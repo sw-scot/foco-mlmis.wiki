@@ -1,6 +1,6 @@
-  FOCO MLMI Symposium Meeting #3
+FOCO MLMI Symposium Meeting #3
 
-Date: Dec 14, 2017 5:30p – 7:00p
+Date: Dec 14, 2016 5:30p – 7:00p
 
   Location: Long’s Peak is on the 3rd floor of the AMD building and you can enter through the AMD lobby (just to the left after exiting the elevators). AMD is in building A of 2950 E. Harmony Road (also the CA technologies building). The Building A entrance will be open still between 5PM and 6PM.
 
@@ -12,3 +12,16 @@ Date: Dec 14, 2017 5:30p – 7:00p
 *   15 min discussion by Dan Yee on “How I might have used ML in a previous work problem” (committed)
 *   Presenting CNTK/Microsoft Cognitive Toolkit (Bogdan Burlacu) (uncommitted)
 *   Various ethics topics for the remainder of the meeting.
+
+---
+
+FOCO MLMI Symposium Meeting #4
+
+Date: Jan 11, 2017 5:30p – 7:00p
+
+Location: AMD
+
+Agenda:
+
+* 30 Min - Overview of CSU Machine Learning Graduate program (Steve Kromrusch) (committed) 
+
