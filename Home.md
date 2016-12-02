@@ -9,7 +9,7 @@
 **Agenda:**
 
 *   15 min discussion on the Coursera Machine Learning class (committed)
-*   15 min discussion by Dan Yee on “How I might have used ML in a previous work problem” (committed)
+*   15 min discussion by Dan Yee on _“How I might have used ML in a previous work problem”_ (committed)
 *   Presenting CNTK/Microsoft Cognitive Toolkit (Bogdan Burlacu) (uncommitted)
 *   Various ethics topics for the remainder of the meeting. (Steve Kommrusch, et al)
 
