@@ -2,15 +2,21 @@
 
 **Date:** Dec 14, 2016 5:30p – 7:00p
 
-  **Location:** CA Technologies
+**Location:** CA Technologies / Barcelona Conference Room
+- Address: 2950 E Harmony Rd. (Building A north/west) 
+- From the west entrance ascend the stairs in the foyer. 
+- At the top of the stairs turn left (CA Technologies office)
+- The door may be locked or unlocked (I am not sure of the schedule but I will make sure you can get in)
+- The conference room is just on the left (you can see into it from the balcony)
 
-  If you have not received the meeting invite, please reply, and it will be forwarded to you.
+
+  If you have not received the meeting invite, please [reply](mailto:scot.weber@amd.com), and it will be forwarded to you.
 
 **Agenda:**
 
 *   15 min discussion on the [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning) class (committed)
 *   15 min discussion by Dan Yee on _“How I might have used ML in a previous work problem”_ (committed)
-*   Presenting [CNTK](https://www.microsoft.com/en-us/research/product/cognitive-toolkit/) (Bogdan Burlacu) (uncommitted)
+*   15 min presenting [CNTK](https://www.microsoft.com/en-us/research/product/cognitive-toolkit/) (Bogdan Burlacu) (committed)
 *   Various ethics topics for the remainder of the meeting. (Steve Kommrusch, et al)
 
 ---
