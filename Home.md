@@ -2,7 +2,7 @@
 
 **Date:** Dec 14, 2016 5:30p – 7:00p
 
-  **Location:** Long’s Peak is on the 3rd floor of the AMD building and you can enter through the AMD lobby (just to the left after exiting the elevators). AMD is in building A of 2950 E. Harmony Road (also the CA technologies building). The Building A entrance will be open still between 5PM and 6PM.
+  **Location:** CA Technologies
 
   If you have not received the meeting invite, please reply, and it will be forwarded to you.
 
