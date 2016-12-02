@@ -11,7 +11,7 @@ Date: Dec 14, 2016 5:30p – 7:00p
 *   15 min discussion on the Coursera Machine Learning class (committed)
 *   15 min discussion by Dan Yee on “How I might have used ML in a previous work problem” (committed)
 *   Presenting CNTK/Microsoft Cognitive Toolkit (Bogdan Burlacu) (uncommitted)
-*   Various ethics topics for the remainder of the meeting.
+*   Various ethics topics for the remainder of the meeting. (Steve Kommrusch, et al)
 
 ---
 
@@ -23,5 +23,5 @@ Location: AMD
 
 Agenda:
 
-* 30 Min - Overview of CSU Machine Learning Graduate program (Steve Kromrusch) (committed) 
+* 30 Min - Overview of CSU Machine Learning Graduate program (Steve Kommrusch) (committed) 
 
