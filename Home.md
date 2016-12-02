@@ -8,7 +8,7 @@ Date: Dec 14, 2017 5:30p – 7:00p
 
   Agenda:
 
-*   15 min discussion on the Coursera Machine Learning class
-*   15 min discussion by Dan Yee on “How I might have used ML in a previous work problem”
-*   Presenting CNTK (Bogdan Burlacu)
+*   15 min discussion on the Coursera Machine Learning class (committed)
+*   15 min discussion by Dan Yee on “How I might have used ML in a previous work problem” (committed)
+*   Presenting CNTK/Microsoft Cognitive Toolkit (Bogdan Burlacu) (uncommitted)
 *   Various ethics topics for the remainder of the meeting.
