@@ -1,4 +1,4 @@
-FOCO MLMI Symposium Meeting #3
+# FOCO MLMI Symposium Meeting #3
 
 **Date:** Dec 14, 2016 5:30p – 7:00p
 
@@ -15,7 +15,7 @@ FOCO MLMI Symposium Meeting #3
 
 ---
 
-FOCO MLMI Symposium Meeting #4
+# FOCO MLMI Symposium Meeting #4
 
 **Date:** Jan 11, 2017 5:30p – 7:00p
 
