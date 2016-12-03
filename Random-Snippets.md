@@ -16,6 +16,11 @@ http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduc
 
 ---
 
+###Convolutional Neural Networks
+- http://cs231n.github.io/convolutional-networks/
+
+---
+
 ###Understanding LSTM Networks
 http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 
