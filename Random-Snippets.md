@@ -1,5 +1,6 @@
 ###Trippy Picture Convolutions
-https://github.com/jcjohnson/neural-style
+- https://github.com/jcjohnson/neural-style
+- https://github.com/jcjohnson/fast-neural-style
 
 ---
 
