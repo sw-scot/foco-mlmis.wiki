@@ -1,3 +1,8 @@
+###Trippy Picture Convolutions
+https://github.com/jcjohnson/neural-style
+
+---
+
 ###A Neural Network in 11 lines of Python
 http://iamtrask.github.io/2015/07/12/basic-python-network/
 
