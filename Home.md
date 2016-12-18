@@ -1,3 +1,17 @@
+# FOCO MLMI Symposium Meeting #4
+
+**Date:** Jan 11, 2017 5:30p – 7:00p
+
+**Location:** AMD
+
+**Agenda:**
+
+* 45 Min - Overview of CSU Machine Learning Graduate program (Steve Kommrusch) (committed) 
+* 15 Min - Neural Networks for Camera White Balance (Andy) (committed)
+* 30 Min - Ethics Discussion: Video [Global Ethics Forum: The Pros, Cons, and Ethical Dilemmas of Artificial Intelligence](https://www.youtube.com/watch?v=HY1t0tj45Fk)
+
+---
+
 # FOCO MLMI Symposium Meeting #3
 
 **Date:** Dec 14, 2016 5:30p – 7:00p
@@ -22,14 +36,5 @@
 
 ---
 
-# FOCO MLMI Symposium Meeting #4
 
-**Date:** Jan 11, 2017 5:30p – 7:00p
-
-**Location:** AMD
-
-**Agenda:**
-
-* 45 Min - Overview of CSU Machine Learning Graduate program (Steve Kommrusch) (committed) 
-* 15 Min - Neural Networks for Camera White Balance (Andy) (committed)
 
