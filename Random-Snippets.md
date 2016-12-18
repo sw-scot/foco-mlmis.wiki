@@ -1,3 +1,7 @@
+### [Tech giants open virtual worlds to bevy of AI programs] (http://www.nature.com/news/tech-giants-open-virtual-worlds-to-bevy-of-ai-programs-1.21151)
+
+---
+
 ###Trippy Picture Convolutions
 - https://github.com/jcjohnson/neural-style
 - https://github.com/jcjohnson/fast-neural-style
