@@ -8,7 +8,8 @@
 
 * 45 Min - Overview of CSU Machine Learning Graduate program (Steve Kommrusch) (committed) 
 * 15 Min - Neural Networks for Camera White Balance (Andy) (committed)
-* 30 Min - Ethics Discussion: Video [Global Ethics Forum: The Pros, Cons, and Ethical Dilemmas of Artificial Intelligence](https://www.youtube.com/watch?v=HY1t0tj45Fk)
+* 30 Min - Ethics Discussion:
+  - [Global Ethics Forum: The Pros, Cons, and Ethical Dilemmas of Artificial Intelligence (video)](https://www.youtube.com/watch?v=HY1t0tj45Fk)
 
 ---
 
@@ -32,6 +33,12 @@
 *   15 min discussion by Dan Yee on _“How I might have used ML in a previous work problem”_ (committed)
 *   15 min presenting [CNTK](https://www.microsoft.com/en-us/research/product/cognitive-toolkit/) (Bogdan Burlacu) (committed) (Sayan Pathak / Cognitive Toolkit CNTK Deep Dive and Hands-on Tutorial - Nov 2016)
 *   Various ethics topics for the remainder of the meeting. (Steve Kommrusch, et al)
+  -  [MIT Technology Review - Technology and Inequality](https://www.technologyreview.com/s/531726/technology-and-inequality/)
+  -  [CGP Grey - Humans Need Not Apply](https://www.youtube.com/watch?v=7Pq-S557XQU)
+  -  [Tech Crunch article about manufacturing jobs](https://techcrunch.com/2016/11/09/trump-promises-to-bring-back-manufacturing-jobs-but-robots-wont-let-him/)
+  -  [NYT article on Endowment for Ethics and Computational Technologies](http://www.nytimes.com/2016/11/02/technology/new-research-center-to-explore-ethics-of-artificial-intelligence.html?_r=0)
+  -  [Pros, Cons, and Ethical Dilemmas of Artificial Intelligence](http://www.carnegiecouncil.org/en_US/studio/multimedia/20160922/index.html/_view/lang=en_US)
+
 
 
 ---
