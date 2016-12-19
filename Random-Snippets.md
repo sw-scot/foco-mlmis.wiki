@@ -1,4 +1,6 @@
-### [Tech giants open virtual worlds to bevy of AI programs] (http://www.nature.com/news/tech-giants-open-virtual-worlds-to-bevy-of-ai-programs-1.21151)
+### Truly Random Links of Interesting Stuff
+- [Extracting Structured Data From Recipes Using Conditional Random Fields](http://open.blogs.nytimes.com/2015/04/09/extracting-structured-data-from-recipes-using-conditional-random-fields/)
+- [Tech giants open virtual worlds to bevy of AI programs] (http://www.nature.com/news/tech-giants-open-virtual-worlds-to-bevy-of-ai-programs-1.21151)
 
 ---
 
