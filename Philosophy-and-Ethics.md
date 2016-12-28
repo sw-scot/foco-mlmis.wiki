@@ -1,3 +1,6 @@
+Man-Made Minds: Living with Thinking Machines
+https://www.youtube.com/watch?v=zhZTTVb5Ftw
+
 MIT Technology Review - Technology and Inequality
 https://www.technologyreview.com/s/531726/technology-and-inequality/
 
