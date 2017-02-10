@@ -1,3 +1,17 @@
+# FOCO MLMI Symposium Meeting #5
+
+**Date:** Feb 15, 2017 5:30p – 7:00p
+
+**Location:** CA / 2950 E Harmony Rd. (Building A north/west)
+
+**Agenda:**
+
+* 30 Min - What is Consciousness? (Andy Goris) (committed) 
+* 15 Min - Overview of Stanford 224N - NLP (Bogdan) (committed)
+* 30 Min - Ethics Discussion (Open)
+
+---
+
 # FOCO MLMI Symposium Meeting #4
 
 **Date:** Jan 11, 2017 5:30p – 7:00p
