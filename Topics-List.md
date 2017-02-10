@@ -1,4 +1,4 @@
-Biology of Mind
-Evolution of information, ideas, knowledge
-Perception
-Local AI Activities
+-Biology of Mind
+-Evolution of information, ideas, knowledge
+-Perception
+-Local AI Activities
