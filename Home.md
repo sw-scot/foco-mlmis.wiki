@@ -5,9 +5,9 @@
 **Location:** CA / 2950 E Harmony Rd. (Building A north/west)
 
 **Agenda:**
-
-* 30 Min - What is Consciousness? (Andy Goris) (committed) 
-* 15 Min - Overview of Stanford 224N - NLP (Bogdan) (committed)
+ 
+* 30 Min - Overview of Stanford 224N - NLP (Bogdan) (committed)
+* 30 Min - Synthesizing Benchmarks for Predictive Modelling (Steve Kommrusch) (committed)
 * 30 Min - Ethics Discussion (Open)
 
 ---
