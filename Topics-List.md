@@ -1,3 +1,4 @@
+- Overview of Stanford 224N - Class Project (Bogdan)
 - Biology of Mind
 - Evolution of information, ideas, knowledge
 - Perception
