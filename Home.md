@@ -1,3 +1,12 @@
+# FOCO MLMI Symposium Meeting #6
+
+**Date:** March 22, 2017 5:30p - 7:00p
+
+**Location:** MSFT / 
+
+* 45 Min - Survey of Artificial Consciousness (Scot/Andi)
+* Ethics / Consciousness - Robot Rights (EU Legislation), OpenAI
+
 # FOCO MLMI Symposium Meeting #5
 
 **Date:** Feb 15, 2017 5:30p – 7:00p
