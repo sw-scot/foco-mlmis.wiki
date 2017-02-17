@@ -17,8 +17,8 @@
  
 * 30 Min - Overview of Stanford 224N - NLP (Bogdan) (committed)
 * 30 Min - Synthesizing Benchmarks for Predictive Modelling (Steve Kommrusch) (committed)
-  - Slides:
-  - Paper: 
+  - Slides:https://speakerdeck.com/chriscummins/synthesizing-benchmarks-for-predictive-modelling-cgo-17
+  - Paper: http://homepages.inf.ed.ac.uk/hleather/publications/2017-benchsynth-cgo.pdf
 * 30 Min - Ethics Discussion (Open)
 
 ---
