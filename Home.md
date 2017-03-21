@@ -2,7 +2,7 @@
 
 **Date:** March 22, 2017 5:30p - 7:00p
 
-**Location:** MSFT / 
+**Location:** MSFT / Above Himalayan Bistro in Front Range Village
 
 * 45 Min - Survey of Artificial Consciousness (Scot/Andi)
 * Ethics / Consciousness - Robot Rights (EU Legislation), OpenAI
