@@ -4,7 +4,7 @@
 
 **Location:** MSFT / Above Himalayan Bistro in Front Range Village
 
-* 45 Min - Survey of Artificial Consciousness (Scot/Andi)
+* 45 Min - Survey of Artificial Consciousness (Andy)
 * Ethics / Consciousness - Robot Rights (EU Legislation), OpenAI
 
 # FOCO MLMI Symposium Meeting #5
