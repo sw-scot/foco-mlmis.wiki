@@ -1,3 +1,15 @@
+# FOCO MLMI Symposium Meeting #7
+
+**Date:** April 19, 2017 5:30p - 7:00p
+
+**Location:** 
+
+* 10 Min - MIRI Conversation
+* 35 Min - Bogdan's Brain
+* Ethics / Consciousness - Robot Rights (EU Legislation), OpenAI
+
+---
+
 # FOCO MLMI Symposium Meeting #6
 
 **Date:** March 22, 2017 5:30p - 7:00p
@@ -6,6 +18,8 @@
 
 * 45 Min - Survey of Artificial Consciousness (Andy)
 * Ethics / Consciousness - Robot Rights (EU Legislation), OpenAI
+
+---
 
 # FOCO MLMI Symposium Meeting #5
 
