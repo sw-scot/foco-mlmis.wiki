@@ -7,6 +7,7 @@
 * 10 Min - MIRI Conversation
 * 35 Min - Bogdan's Brain
 * Ethics / Consciousness - Robot Rights (EU Legislation), OpenAI
+** https://intelligence.org/2017/02/28/using-machine-learning/
 
 ---
 
