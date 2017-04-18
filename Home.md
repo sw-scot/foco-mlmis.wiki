@@ -2,7 +2,7 @@
 
 **Date:** April 19, 2017 5:30p - 7:00p
 
-**Location:** 
+**Location:** AMD
 
 * 10 Min - MIRI Conversation
 * 35 Min - Bogdan's Brain
