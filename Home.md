@@ -1,5 +1,16 @@
-# FOCO MLMI Symposium Meeting #7
+# FOCO MLMI Symposium Meeting #8
 
+**Date:** May 17, 2017 5:30p - 7:00p
+
+**Location:** CA
+
+* 30 Min - Survey of Synthetic Consciousness efforts
+* 30 Min - Bogdan's Brain - Tensorflow / Torch example
+* Ethics / Consciousness - ML in Microadvertising Dave Graham
+
+-----
+
+# FOCO MLMI Symposium Meeting #7
 **Date:** April 19, 2017 5:30p - 7:00p
 
 **Location:** AMD
