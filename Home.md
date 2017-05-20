@@ -7,6 +7,7 @@
 * 30 Min - Survey of Synthetic Consciousness efforts
 * 30 Min - Bogdan's Brain - Tensorflow / Torch example
 * Ethics / Consciousness - ML in Microadvertising Dave Graham
+  with example use of: https://applymagicsauce.com/demo.html
 
 -----
 
