@@ -1,3 +1,15 @@
+# FOCO MLMI Symposium Meeting #9
+
+**Date:** June 28, 2017 5:30p - 7:00p
+
+**Location:** Microsoft
+
+* 30 Min - Torch example (Steve)
+* 60 Min - MIRI paper TBA with possible Skype callin at 6PM
+* Ethics / Consciousness - General post-7PM discussion
+
+-----
+
 # FOCO MLMI Symposium Meeting #8
 
 **Date:** May 17, 2017 5:30p - 7:00p
