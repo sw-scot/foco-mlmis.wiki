@@ -5,7 +5,8 @@
 **Location:** Microsoft
 
 * 30 Min - Torch example (Steve)
-* 60 Min - MIRI paper TBA with possible Skype callin at 6PM
+* 60 Min - MIRI inspired paper:
+           http://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
 * Ethics / Consciousness - General post-7PM discussion
 
 -----
