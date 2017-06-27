@@ -6,7 +6,8 @@
 
 * 30 Min - Torch example (Steve)
 * 60 Min - MIRI inspired paper: Generative Adversarial Nets:
-           http://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
+  * Paper: http://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
+  * Slides: http://www.cs.toronto.edu/~dtarlow/pos14/talks/goodfellow.pdf
 * Ethics / Consciousness - General post-7PM discussion
 
 -----
