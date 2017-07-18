@@ -1,3 +1,25 @@
+# FOCO MLMI Symposium Meeting #11
+
+**Date:** August ??, 2017 5:30p - 7:00p
+
+**Location:** ??
+
+* 60 Min - Generative Adversarial nets theme continued (see June notes for paper and slides)
+  * We will discuss sections 2.2 and 2.5 of the paper below.
+  * https://intelligence.org/files/AlignmentMachineLearning.pdf
+* Ethics / Consciousness - General post-7PM discussion
+
+-----
+# FOCO MLMI Symposium Meeting #10
+
+**Date:** July 26???, 2017 5:30p - 7:00p
+
+**Location:** ???
+
+* 30 Min - ??
+* ???
+
+-----
 # FOCO MLMI Symposium Meeting #9
 
 **Date:** June 28, 2017 5:30p - 7:00p
