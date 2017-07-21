@@ -14,7 +14,7 @@
 
 **Date:** July 26, 2017 5:30p - 7:00p
 
-**Location:** ???
+**Location:** 2950 E Harmony Rd, Advance Micro Devices 3rd floor.
 
 * 45-60 min: Review 60 minutes episode and discuss (key sections to be shown
   during symposium, but please watch AI portion of episode before meeting) (John D, Steve K)
