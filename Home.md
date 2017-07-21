@@ -12,12 +12,15 @@
 -----
 # FOCO MLMI Symposium Meeting #10
 
-**Date:** July 26???, 2017 5:30p - 7:00p
+**Date:** July 26, 2017 5:30p - 7:00p
 
 **Location:** ???
 
-* 30 Min - ??
-* ???
+* 45-60 min: Review 60 minutes episode and discuss (key sections to be
+  shown during symposium, but please watch episode before meeting) (John D, Steve K)
+   * http://www.cbsnews.com/videos/artificial-intelligence-japans-babe-ruth/
+* 30-45 min: TBD (presentation by Scot or reinforcement learning talk by Steve)
+   * Learning to run: https://www.youtube.com/watch?v=faDKMMwOS2Q
 
 -----
 # FOCO MLMI Symposium Meeting #9
