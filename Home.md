@@ -19,8 +19,9 @@
 * 45-60 min: Review 60 minutes episode and discuss (key sections to be shown
   during symposium, but please watch AI portion of episode before meeting) (John D, Steve K)
    * http://www.cbsnews.com/videos/artificial-intelligence-japans-babe-ruth/
-* 30-45 min: TBD (presentation by Scot or reinforcement learning talk by Steve)
+* 30-45 min: Reinforcement learning talk by Steve
    * Learning to run: https://www.youtube.com/watch?v=faDKMMwOS2Q
+   * Then go over CSU CS480 assignment 5 (reinforcement learning)
 
 -----
 # FOCO MLMI Symposium Meeting #9
