@@ -1,12 +1,28 @@
-# FOCO MLMI Symposium Meeting #11
+# FOCO MLMI Symposium Meeting #12
 
-**Date:** August ??, 2017 5:30p - 7:00p
+**Date:** September ??, 2017 5:30p - 7:00p
 
 **Location:** ??
 
-* 60 Min - Generative Adversarial nets theme continued (see June notes for paper and slides)
+* ?? CVPR news by Bogdan?
+* ?? TedX talk on Fake News machine learning by Jay?
+* ?? Topic by Scot?
+* Ethics / Consciousness - General post-7PM discussion
+
+-----
+# FOCO MLMI Symposium Meeting #11
+
+**Date:** August 23, 2017 5:30p - 7:00p
+
+**Location:** 2950 E. Harmony Rd (CA or AMD TBD)
+
+* 45 Min - Generative Adversarial nets theme continued (see June notes for paper and slides)
   * We will discuss sections 2.2 and 2.5 of the paper below.
   * https://intelligence.org/files/AlignmentMachineLearning.pdf
+* 45 min TBD (options below)
+  * Probably push to October?: MIRI transparency topic (understanding what a network has learned)
+  * Continue risk, safety, and regulation topic started on email
+    * 
 * Ethics / Consciousness - General post-7PM discussion
 
 -----
