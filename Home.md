@@ -14,7 +14,7 @@
 
 **Date:** August 23, 2017 5:30p - 7:00p
 
-**Location:** 2950 E. Harmony Rd (CA or AMD TBD)
+**Location:** 2950 E. Harmony Rd, Advanced Micro Devices, Longs Peak Room 3rd floor.
 
 * 45 Min - Generative Adversarial nets theme continued (see June notes for paper and slides)
   * We will discuss sections 2.2 and 2.5 of the paper below.
