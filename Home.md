@@ -23,7 +23,7 @@
   * https://techcrunch.com/2017/07/19/this-famous-roboticist-doesnt-think-elon-musk-understands-ai/
   * http://fortune.com/2017/07/15/elon-musk-artificial-intelligence-2/
   * http://gizmodo.com/no-facebook-did-not-panic-and-shut-down-an-ai-program-1797414922
-* Ethics / Consciousness - General post-7PM discussion
+* Brief Coursera course update(s)
 
 -----
 # FOCO MLMI Symposium Meeting #10
