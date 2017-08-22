@@ -19,10 +19,10 @@
 * 45 Min - Generative Adversarial nets theme continued (see June notes for paper and slides)
   * We will discuss sections 2.2 and 2.5 of the paper below.
   * https://intelligence.org/files/AlignmentMachineLearning.pdf
-* 45 min TBD (options below)
-  * Probably push to October?: MIRI transparency topic (understanding what a network has learned)
-  * Continue risk, safety, and regulation topic started on email
-    * 
+* Continue risk, safety, and regulation topic started on email
+  * https://techcrunch.com/2017/07/19/this-famous-roboticist-doesnt-think-elon-musk-understands-ai/
+  * http://fortune.com/2017/07/15/elon-musk-artificial-intelligence-2/
+  * http://gizmodo.com/no-facebook-did-not-panic-and-shut-down-an-ai-program-1797414922
 * Ethics / Consciousness - General post-7PM discussion
 
 -----
