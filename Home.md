@@ -19,6 +19,8 @@
 * 45 Min - Generative Adversarial nets theme continued (see June notes for paper and slides)
   * We will discuss sections 2.2 and 2.5 of the paper below.
   * https://intelligence.org/files/AlignmentMachineLearning.pdf
+  * Section 2.2 reference: https://ai-alignment.com/mimicry-maximization-and-meeting-halfway-c149dd23fc17
+  * Section 2.5 reference: http://edge.org/conversation/the-myth-of-ai#26015
 * Continue risk, safety, and regulation topic started on email
   * https://techcrunch.com/2017/07/19/this-famous-roboticist-doesnt-think-elon-musk-understands-ai/
   * http://fortune.com/2017/07/15/elon-musk-artificial-intelligence-2/
