@@ -1,12 +1,39 @@
-# FOCO MLMI Symposium Meeting #12
+# FOCO MLMI Symposium Meeting #13
 
-**Date:** September ??, 2017 5:30p - 7:00p
+**Date:** November 15, 2017 5:30p - 7:00p
 
 **Location:** ??
 
-* ?? CVPR news by Bogdan?
-* ?? TedX talk on Fake News machine learning by Jay?
+* MIRI regulatory survey (John lead discussion, no slides)
+   * what are the details of machine learning laws being proposed around the world?
+   * 3 (or 22?) laws of robotics?
+* Davos proposal to tax automation?
+* Basic income ideas?
+* Deontological (rule-based) ethics contrasted with other systems?
+
+-----
+# FOCO MLMI Symposium Meeting #13
+
+**Date:** October 18, 2017 5:30p - 7:00p
+
+**Location:** ??
+
+* Steve present something from CSU work (Big Data? Speech recognition?)
+* Bogdan give class summary
+* Ethics / Consciousness - General post-7PM discussion
+
+-----
+# FOCO MLMI Symposium Meeting #12
+
+**Date:** September 20, 2017 5:30p - 7:00p
+
+**Location:** Microsoft
+
+* 10 min CVPR news by Bogdan
+* Coursera updates by Dan and Bogdan and Dave
+* 10 min + discussion: TedX talk on Fake News machine learning by Jay
 * ?? Topic by Scot?
+* Data robot: http://www.datasciencecentral.com/video/the-myth-of-the-machine-learning-black-box
 * Ethics / Consciousness - General post-7PM discussion
 
 -----
