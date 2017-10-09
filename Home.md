@@ -8,8 +8,9 @@
    * what are the details of machine learning laws being proposed around the world?
    * 3 (or 22?) laws of robotics?
 * Davos proposal to tax automation?
-* Basic income ideas?
+* Basic income vs earned income tax credit ideas?
 * Deontological (rule-based) ethics contrasted with other systems?
+* moralfoundations.org
 
 -----
 # FOCO MLMI Symposium Meeting #13
@@ -18,7 +19,7 @@
 
 **Location:** ??
 
-* Steve present something from CSU work (Big Data? Speech recognition?)
+* Steve, Dave, Scot present Spark (data-center wide information processing)
 * Bogdan give class summary
 * Ethics / Consciousness - General post-7PM discussion
 
@@ -29,10 +30,10 @@
 
 **Location:** Microsoft
 
-* 10 min CVPR news by Bogdan
+* CVPR news by Bogdan
+  * Discussed dense convolutional networks best paper: http://openaccess.thecvf.com/content_cvpr_2017/papers/Huang_Densely_Connected_Convolutional_CVPR_2017_paper.pdf
 * Coursera updates by Dan and Bogdan and Dave
 * 10 min + discussion: TedX talk on Fake News machine learning by Jay
-* ?? Topic by Scot?
 * Data robot: http://www.datasciencecentral.com/video/the-myth-of-the-machine-learning-black-box
 * Ethics / Consciousness - General post-7PM discussion
 
