@@ -17,9 +17,12 @@
 
 **Date:** October 18, 2017 5:30p - 7:00p
 
-**Location:** ??
+**Location:** Advanced Micro Devices
 
 * Steve, Dave, Scot present Spark (data-center wide information processing)
+  * Intro to Spark and RDDs from CSU CS535: http://www.cs.colostate.edu/~cs535/slides/week4-A.pdf
+  * Spark (and Scala) example functions supported by RDDs: http://www.cs.colostate.edu/~cs535/slides/week4-B.pdf
+  * Spark key/value pair RDDs and Page Rank Example code: http://www.cs.colostate.edu/~cs535/slides/week5-A.pdf
 * Bogdan give class summary
 * Ethics / Consciousness - General post-7PM discussion
 
