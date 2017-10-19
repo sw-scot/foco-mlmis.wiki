@@ -4,13 +4,13 @@
 
 **Location:** ??
 
-* MIRI regulatory survey (John lead discussion, no slides)
+* MIRI regulatory survey (John lead discussion, 3-4 slides?)
    * what are the details of machine learning laws being proposed around the world?
    * 3 (or 22?) laws of robotics?
 * Davos proposal to tax automation?
-* Basic income vs earned income tax credit ideas?
-* Deontological (rule-based) ethics contrasted with other systems?
-* moralfoundations.org
+* Basic income vs earned income tax credit ideas? (Dave G 3-4 slides on historical data, need some slides on new proposal)
+* Deontological (rule-based) ethics contrasted with other systems?  (Steve K 3-4 slides)
+* moralfoundations.org (Dave G 3-4 slides)
 
 -----
 # FOCO MLMI Symposium Meeting #13
