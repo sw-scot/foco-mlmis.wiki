@@ -2,15 +2,19 @@
 
 **Date:** November 15, 2017 5:30p - 7:00p
 
-**Location:** ??
+**Location:** Room 226 Lory Student Center, Colorado State University.
+              Enter by going South from the corner of Laurel and Meldrum.
+              Parking there is free after 4PM; Lory Student Center is on SW
+              side of the parking lot.  Room 226 is on the 2nd floor (same
+              floor as the food court).
 
-* MIRI regulatory survey (John lead discussion, 3-4 slides?)
+* MIRI regulatory survey (John lead discussion, 4-5 slides)
    * what are the details of machine learning laws being proposed around the world?
-   * 3 (or 22?) laws of robotics?
+   * Asimov's laws?  Satya Nadella's laws?
 * Davos proposal to tax automation?
-* Basic income vs earned income tax credit ideas? (Dave G 3-4 slides on historical data, need some slides on new proposal)
+* Basic income vs earned income tax credit ideas? (Dave G provided 3 slides on ancient Rome experience, need some slides on new proposal)
 * Deontological (rule-based) ethics contrasted with other systems?  (Steve K 3-4 slides)
-* moralfoundations.org (Dave G 3-4 slides)
+* moralfoundations.org?
 
 -----
 # FOCO MLMI Symposium Meeting #13
