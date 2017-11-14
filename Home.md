@@ -11,10 +11,12 @@
 * MIRI regulatory survey (John lead discussion, 4-5 slides)
    * what are the details of machine learning laws being proposed around the world?
    * Asimov's laws?  Satya Nadella's laws?
-* Davos proposal to tax automation?
-* Basic income vs earned income tax credit ideas? (Dave G provided 3 slides on ancient Rome experience, need some slides on new proposal)
-* Deontological (rule-based) ethics contrasted with other systems?  (Steve K 3-4 slides)
-* moralfoundations.org?
+* Economic and job impact ideas:
+   * Davos proposal to tax automation
+   * Basic income vs earned income tax credit ideas? (Dave G provided 3 slides on ancient Rome experience)
+* Normative ethics and AGI (artificial general intelligence)
+   * Deontological (rule-based) ethics contrasted with other systems?  (Steve K 3-4 slides)
+   * moralfoundations.org
 
 -----
 # FOCO MLMI Symposium Meeting #13
