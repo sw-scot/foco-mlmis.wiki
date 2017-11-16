@@ -11,7 +11,8 @@
    * How does an intelligence with a fair chance of living until the heat death
      of the universe treat resources?
 
------# FOCO MLMI Symposium Meeting #14
+-----
+# FOCO MLMI Symposium Meeting #14
 
 **Date:** November 15, 2017 5:30p - 7:00p
 
