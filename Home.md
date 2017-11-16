@@ -1,4 +1,17 @@
-# FOCO MLMI Symposium Meeting #14
+# FOCO MLMI Symposium Meeting #15
+
+**Date:** December 13, 2017 5:30p - 7:00p
+
+**Location:** AMD
+
+* Economic and job impact ideas:
+   * Davos proposal to tax automation
+   * Basic income vs earned income tax credit ideas? (Dave G provided 3 slides on ancient Rome experience)
+* How to build a stable friendly ASI ethical system
+   * How does an intelligence with a fair chance of living until the heat death
+     of the universe treat resources?
+
+-----# FOCO MLMI Symposium Meeting #14
 
 **Date:** November 15, 2017 5:30p - 7:00p
 
