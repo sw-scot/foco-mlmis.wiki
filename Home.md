@@ -7,11 +7,11 @@
  * Please suggest any presentation or paper you
     would like to lead.  
 
- * Steve could go over his BigData video project
+ * Steve will go over his BigData video project
     slides:  TensorFlow machine learning for distracted driver
     detection and assistance using GPU or CPU cluster.
 
- * We can discuss the 3 interesting links Scot has sent since last meeting:
+ * Discuss the 3 interesting links Scot has sent since last meeting:
    * Deep Learning: A Critical Appraisal
            https://arxiv.org/pdf/1801.00631.pdf
    * Deep learning reconstructs holograms:
@@ -19,7 +19,7 @@
    * NIPS summary (entire conference summarized in 38 pages):
            https://cs.brown.edu/~dabel/blog/posts/misc/nips_2017.pdf
  
-* How to build a stable friendly ASI ethical system
+* How to build a stable friendly ASI ethical system (general discussion)
    * How does an intelligence with a fair chance of living until the heat death
      of the universe treat resources?
    * Are there systemic benefits to having multiple sentient ASIs?
