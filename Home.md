@@ -28,7 +28,8 @@
        there is benefit of mixing different successful approaches to 
        achieve optimal result).
        
------# FOCO MLMI Symposium Meeting #15
+-----
+# FOCO MLMI Symposium Meeting #15
 
 **Date:** December 13, 2017 5:30p - 7:00p
 
