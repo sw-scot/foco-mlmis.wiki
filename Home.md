@@ -1,11 +1,25 @@
+# FOCO MLMI Symposium Meeting #17
+
+**Date:** February 21, 2018   5:30p - 7:00p
+
+**Location:** AMD
+
+ * 5:30-5:45: Socializing, grab pizza, come to order
+ * 5:45-6:15: Scot present classical vs quantum probability
+ * 6:15-7:00: ASI ethics, behaviors, and optimizations
+   * Overview of ASI issues: https://nickbostrom.com/superintelligentwill.pdf
+   * Nick's talk on YouTube: https://www.youtube.com/watch?v=pywF6ZzsghI
+   * There are other ASI topics we could dive into, but let's read and
+     discuss the paper to get a common framework for further discussions.
+ * Overflow topics (after 7PM): ASI, group paper for publishing, Kaggle
+       
+-----
+
 # FOCO MLMI Symposium Meeting #16
 
 **Date:** January 17, 2018 5:30p - 7:00p
 
-**Location:** AMD
-
- * Please suggest any presentation or paper you
-    would like to lead.  
+**Location:** Microsoft
 
  * Steve will go over his BigData video project
     slides:  TensorFlow machine learning for distracted driver
