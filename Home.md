@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #17
 
-**Date:** February 21, 2018   5:30p - 7:00p
+**Date:** February 28, 2018   5:30p - 7:00p
 
 **Location:** AMD
 
