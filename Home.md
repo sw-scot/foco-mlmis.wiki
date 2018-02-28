@@ -9,8 +9,7 @@
  * 6:15-7:00: ASI ethics, behaviors, and optimizations
    * Overview of ASI issues: https://nickbostrom.com/superintelligentwill.pdf
    * Nick's talk on YouTube: https://www.youtube.com/watch?v=pywF6ZzsghI
-   * There are other ASI topics we could dive into, but let's read and
-     discuss the paper to get a common framework for further discussions.
+   * Slides: https://github.com/sw-scot/foco-mlmis/blob/master/lib/SuperIntelligence.pptx
  * Overflow topics (after 7PM): ASI, group paper for publishing, Kaggle
        
 -----
