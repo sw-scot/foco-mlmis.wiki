@@ -9,7 +9,9 @@
    * Review guidelines: https://www.general-ai-challenge.org/ai-race
    * Review draft and discuss
   
------# FOCO MLMI Symposium Meeting #19
+-----
+
+# FOCO MLMI Symposium Meeting #19
 
 **Date:** April 18, 2018   5:30p - 7:00p
 
@@ -20,7 +22,9 @@
    * Review guidelines: https://www.general-ai-challenge.org/ai-race
    * Review draft and discuss
   
------# FOCO MLMI Symposium Meeting #18
+-----
+
+# FOCO MLMI Symposium Meeting #18
 
 **Date:** March 28, 2018   5:30p - 7:00p
 
