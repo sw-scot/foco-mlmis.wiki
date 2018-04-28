@@ -1,4 +1,26 @@
-# FOCO MLMI Symposium Meeting #18
+# FOCO MLMI Symposium Meeting #20
+
+**Date:** May 9th, 2018   5:30p - 7:00p
+
+**Location:** TBA
+
+ * 5:30-5:40: Socializing, grab pizza, come to order
+ * 5:40-7:00: Discuss draft for GoodAI paper on "Solving the AI Race":
+   * Review guidelines: https://www.general-ai-challenge.org/ai-race
+   * Review draft and discuss
+  
+-----# FOCO MLMI Symposium Meeting #19
+
+**Date:** April 18, 2018   5:30p - 7:00p
+
+**Location:** AMD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order
+ * 5:40-7:00: Discuss jointly writing GoodAI paper on "Solving the AI Race":
+   * Review guidelines: https://www.general-ai-challenge.org/ai-race
+   * Review draft and discuss
+  
+-----# FOCO MLMI Symposium Meeting #18
 
 **Date:** March 28, 2018   5:30p - 7:00p
 
