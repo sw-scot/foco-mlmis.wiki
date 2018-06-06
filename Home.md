@@ -1,3 +1,15 @@
+# FOCO MLMI Symposium Meeting #21
+
+**Date:** June 13th, 2018   5:30p - 7:00p
+
+**Location:** Microsoft (above Himalayan Bistro in Front Range Village)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order
+ * 5:40-6:15: Genetic algorithms and 3D path planning (Steve)
+ * 6:15-7:00: CNNs and Visual recognition (Bogdan)
+ * Other topics of discussion: DaVinci Institute, GoodAI thoughts and comments.
+  
+-----
 # FOCO MLMI Symposium Meeting #20
 
 **Date:** May 9th, 2018   5:30p - 7:00p
@@ -10,7 +22,6 @@
    * Review draft and discuss
   
 -----
-
 # FOCO MLMI Symposium Meeting #19
 
 **Date:** April 18, 2018   5:30p - 7:00p
