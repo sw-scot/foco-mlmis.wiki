@@ -1,3 +1,19 @@
+# FOCO MLMI Symposium Meeting #22
+
+**Date:** August 8th, 2018   5:30p - 7:00p
+
+**Location:** TBD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss agenda order as we might go overtime
+ * 5:40-6:10: Repairnator automated program repair (Steve)
+    * https://www.slideshare.net/urlis/how-to-design-a-program-repair-bot-insights-from-the-repairnator-project
+ * 6:10-6:40: Capsule Network Introduction (Scot)
+    * https://en.wikipedia.org/wiki/Capsule_neural_network
+ * 6:40-7:00: ICML best paper short summary (Steve)
+    * Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples (Anish Athalye, Nicholas Carlini, David Wagner) https://arxiv.org/pdf/1802.00420.pdf
+    * Delayed Impact of Fair Machine Learning (Lydia Liu, Sarah Dean, Esther Rolf, Max Simchowitz, Moritz Hardt) https://arxiv.org/pdf/1803.04383.pdf
+
+-----
 # FOCO MLMI Symposium Meeting #21
 
 **Date:** June 13th, 2018   5:30p - 7:00p
