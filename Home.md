@@ -2,7 +2,7 @@
 
 **Date:** August 8th, 2018   5:30p - 7:00p
 
-**Location:** TBD
+**Location:** AMD (2950 E. Harmony Rd, 3rd floor)
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss agenda order as we might go overtime
  * 5:40-6:00: Repairnator automated program repair (Steve)
