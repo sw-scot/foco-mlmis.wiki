@@ -10,6 +10,7 @@
  * 6:30-7:00: Capsule Network Introduction (Scot)
     * https://en.wikipedia.org/wiki/Capsule_neural_network
  * Overtime: Discuss venues for AI safety paper submission
+    * https://github.com/sw-scot/foco-mlmis/blob/master/lib/FCMIMLAIRiskMitigation.pdf
     
 -----
 # FOCO MLMI Symposium Meeting #22
