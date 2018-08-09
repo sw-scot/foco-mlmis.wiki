@@ -1,3 +1,17 @@
+# FOCO MLMI Symposium Meeting #23
+
+**Date:** September 12th, 2018   5:30p - 7:00p
+
+**Location:** TBD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss agenda order as we might go overtime
+ * 5:40-6:30: FAQ on Paul Christiano's work (from MIRI newsletter) (Steve)
+    * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=9b2b33c738&e=f1ffe78e14
+ * 6:30-7:00: Capsule Network Introduction (Scot)
+    * https://en.wikipedia.org/wiki/Capsule_neural_network
+ * Overtime: Discuss venues for AI safety paper submission
+    
+-----
 # FOCO MLMI Symposium Meeting #22
 
 **Date:** August 8th, 2018   5:30p - 7:00p
@@ -11,6 +25,7 @@
     * https://en.wikipedia.org/wiki/Capsule_neural_network
  * 6:30-7:00: ICML best paper short summary (Steve)
     * Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples (Anish Athalye, Nicholas Carlini, David Wagner) https://arxiv.org/pdf/1802.00420.pdf
+      * https://www.anish.io/files/icml2018_obfuscated_poster.pdf
     * Delayed Impact of Fair Machine Learning (Lydia Liu, Sarah Dean, Esther Rolf, Max Simchowitz, Moritz Hardt) https://arxiv.org/pdf/1803.04383.pdf
 
 -----
