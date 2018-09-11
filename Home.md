@@ -2,7 +2,7 @@
 
 **Date:** September 12th, 2018   5:30p - 7:00p
 
-**Location:** TBD
+**Location:** Advantest.  4700 Innovation Drive, Unit D (southeast building of four).  Attendees will need to knock on the front door to get in.
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss agenda order as we might go overtime
  * 5:40-6:30: FAQ on Paul Christiano's work (from MIRI newsletter) (Steve)
