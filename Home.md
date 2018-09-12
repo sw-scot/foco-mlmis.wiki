@@ -9,6 +9,7 @@
     * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=9b2b33c738&e=f1ffe78e14
  * 6:30-7:00: Capsule Network Introduction (Scot)
     * https://en.wikipedia.org/wiki/Capsule_neural_network
+    * YouTube: https://www.youtube.com/watch?v=VKoLGnq15RM
  * Overtime: Discuss venues for AI safety paper submission
     * https://github.com/sw-scot/foco-mlmis/blob/master/lib/FCMIMLAIRiskMitigation.pdf
     
