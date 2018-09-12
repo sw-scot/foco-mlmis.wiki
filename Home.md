@@ -7,6 +7,7 @@
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss agenda order as we might go overtime
  * 5:40-6:30: FAQ on Paul Christiano's work (from MIRI newsletter) (Steve)
     * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=9b2b33c738&e=f1ffe78e14
+    * Includes a link to this intro: https://ai-alignment.com/iterated-distillation-and-amplification-157debfd1616
  * 6:30-7:00: Capsule Network Introduction (Scot)
     * https://en.wikipedia.org/wiki/Capsule_neural_network
     * YouTube: https://www.youtube.com/watch?v=VKoLGnq15RM
