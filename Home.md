@@ -1,3 +1,20 @@
+# FOCO MLMI Symposium Meeting #24
+
+**Date:** January 23rd, 2019   5:30p - 7:00p
+
+**Location:** TBD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order
+ * 5:40-6PM: Discuss format and content goals for FOCO-MLMI 2019
+ * 6PM: A Style-Based Generator Architecture for Generative Adversarial Networks
+    * Paper: https://arxiv.org/pdf/1812.04948.pdf
+    * Implication discussion: https://singularityhub.com/2018/12/24/nvidias-fake-faces-are-a-masterpiece-but-have-deeper-implications/#sm.0016pk91f119cfrkrfd15lq6mllln
+ * Depending on time, I can also go over my research from last semester on program repair:
+    * Paper: https://arxiv.org/pdf/1901.01808.pdf
+ * Overtime: Continue discussing topics for the year
+    * https://github.com/sw-scot/foco-mlmis/blob/master/lib/FCMIMLAIRiskMitigation.pdf
+    
+-----
 # FOCO MLMI Symposium Meeting #23
 
 **Date:** September 12th, 2018   5:30p - 7:00p
