@@ -2,7 +2,7 @@
 
 **Date:** January 23rd, 2019   5:30p - 7:00p
 
-**Location:** TBD
+**Location:** AMD (2950 E. Harmony Rd, 3rd floor)
 
  * 5:30-5:40: Socializing, grab pizza, come to order
  * 5:40-6PM: Discuss format and content goals for FOCO-MLMI 2019
