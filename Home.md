@@ -1,3 +1,19 @@
+# FOCO MLMI Symposium Meeting #25
+
+**Date:** February ???, 2019   5:30p - 7:00p
+
+**Location:** TBD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order
+ * Agenda ideas:
+    * Where can we publish our 2-page abstract, perhaps expanded, do we want to pick another topic
+    * How do we leverage ML into industry?
+       * What AI failures have there been in the marketplace?
+    * How can we as a group have impact?
+    * Interested in learning about leading-edge techniques
+    * Should we split to 2 meetings if one group wants to work on paper
+
+-----
 # FOCO MLMI Symposium Meeting #24
 
 **Date:** January 23rd, 2019   5:30p - 7:00p
