@@ -1,11 +1,13 @@
 # FOCO MLMI Symposium Meeting #25
 
-**Date:** February ???, 2019   5:30p - 7:00p
+**Date:** February 20th, 2019   5:30p - 7:00p
 
 **Location:** TBD
 
  * 5:30-5:40: Socializing, grab pizza, come to order
  * Agenda ideas:
+    * 20 minutes from 60 minutes episode: One of the 60 Minutes sgments on 1/13, "The Oracle of AI", might be worth playing in the MLMI meeting. The segment is about 15 minutes long.  While a couple minutes are very basic, it raises some interesting points for discussion.
+    * Forbes: https://www.forbes.com/sites/bernardmarr/2018/12/03/5-important-artificial-intelligence-predictions-for-2019-everyone-should-read/amp/
     * Where can we publish our 2-page abstract, perhaps expanded, do we want to pick another topic
     * How do we leverage ML into industry?
        * What AI failures have there been in the marketplace?
