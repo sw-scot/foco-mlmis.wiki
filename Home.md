@@ -2,7 +2,7 @@
 
 **Date:** February 20th, 2019   5:30p - 7:00p
 
-**Location:** TBD
+**Location:** Advantest, 4700 Innovation Drive, Unit D.  There are four buildings at 4700; Advantest is the one to the southeast.  Enter at the covered entrance which is on the northwest corner of the building.
 
  * 5:30-5:40: Socializing, grab pizza, come to order
  * Agenda ideas:
