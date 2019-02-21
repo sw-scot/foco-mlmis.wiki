@@ -1,3 +1,9 @@
+# FOCO MLMI Symposium Meeting #26
+
+**Date:** March 27th, 2019   5:30p - 7:00p
+
+--------------------------------------------------------------------------
+
 # FOCO MLMI Symposium Meeting #25
 
 **Date:** February 20th, 2019   5:30p - 7:00p
@@ -15,6 +21,12 @@
     * Interested in learning about leading-edge techniques
     * Should we split to 2 meetings if one group wants to work on paper
 
+  * Upcoming ideas:
+    * How do we leverage ML into industry?
+      * Putting AI into Practice by Bernard Marr book discussion?
+      * Scot or others please find articles or youtube videos on the topic
+      * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+    * MIRI topic from monthly report (AI threats?)
 -----
 # FOCO MLMI Symposium Meeting #24
 
