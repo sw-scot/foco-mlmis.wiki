@@ -27,6 +27,8 @@
       * Scot or others please find articles or youtube videos on the topic
       * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
     * MIRI topic from monthly report (AI threats?)
+    * Recent text generator
+      * https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html
 -----
 # FOCO MLMI Symposium Meeting #24
 
