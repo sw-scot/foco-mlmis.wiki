@@ -1,6 +1,20 @@
 # FOCO MLMI Symposium Meeting #26
 
-**Date:** March 27th, 2019   5:30p - 7:00p
+**Date:** March 27th, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** AMD (2950 E. Harmony Rd, 3rd floor)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 4 agenda items based on attendee interest and conflicts
+ * Item 1: Cooperative Inverse Reinforcement Learning
+   * Overview of Cooperative Inverse Reinforcement Learning paper: https://arxiv.org/abs/1606.03137
+   * Discussion of CIRL paper: https://bair.berkeley.edu/blog/2017/08/17/cooperatively-learning-human-values/
+ * Item 2: GTC 2019
+   * View NVIDIA quick summary of GTC2019: https://www.youtube.com/watch?v=9K9We5mZY9w
+   * Steve present GTC summary slides
+ * Item 3: AI in practice
+   * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+ * Item 4: Text generator
+   * https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html
 
 --------------------------------------------------------------------------
 
