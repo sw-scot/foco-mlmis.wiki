@@ -2,7 +2,7 @@
 
 **Date:** April 24th, 2019   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** AMD (2950 E. Harmony Rd, 3rd floor)
+**Location:** TBD
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 4 agenda items based on attendee interest and conflicts
  * Item 1: AI in practice (lead by Steve)
