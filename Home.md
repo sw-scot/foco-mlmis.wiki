@@ -4,7 +4,7 @@
 
 **Location:** TBD
 
- * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 4 agenda items based on attendee interest and conflicts
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
  * Item 1: AI in practice (lead by Steve)
    * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
  * Item 2: Text generator (lead by Steve and Scot)
