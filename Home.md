@@ -1,3 +1,17 @@
+# FOCO MLMI Symposium Meeting #27
+
+**Date:** April 24th, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** AMD (2950 E. Harmony Rd, 3rd floor)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 4 agenda items based on attendee interest and conflicts
+ * Item 1: AI in practice (lead by Steve)
+   * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+ * Item 2: Text generator (lead by Steve and Scot)
+   * https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html
+
+--------------------------------------------------------------------------
+
 # FOCO MLMI Symposium Meeting #26
 
 **Date:** March 27th, 2019   5:30p - 7:00p (late discussion until 8PM)
