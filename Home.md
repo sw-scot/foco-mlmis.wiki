@@ -22,7 +22,8 @@
    * Paper: https://arxiv.org/pdf/1902.09469.pdf
    * Graphics: https://www.alignmentforum.org/s/Rm6oQRJJmhGCcLvxh
  * Item 2: Text generator (lead by Steve and Scot)
-   * https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html
+   * Paper: https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+   * Discussion: https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html
 
 --------------------------------------------------------------------------
 
