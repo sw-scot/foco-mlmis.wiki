@@ -1,3 +1,16 @@
+# FOCO MLMI Symposium Meeting #28
+
+**Date:** May ??, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** TBD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
+ * Item 1: AI in practice (lead by Steve and John)
+   * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+ * Item 2: TBD
+
+--------------------------------------------------------------------------
+
 # FOCO MLMI Symposium Meeting #27
 
 **Date:** April 24th, 2019   5:30p - 7:00p (late discussion until 8PM)
@@ -5,8 +18,9 @@
 **Location:** TBD
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
- * Item 1: AI in practice (lead by Steve)
-   * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+ * Item 1: Embedded Agency (lead by Steve)
+   * Paper: https://arxiv.org/pdf/1902.09469.pdf
+   * Graphics: https://www.alignmentforum.org/s/Rm6oQRJJmhGCcLvxh
  * Item 2: Text generator (lead by Steve and Scot)
    * https://slate.com/technology/2019/02/openai-gpt2-text-generating-algorithm-ai-dangerous.html
 
