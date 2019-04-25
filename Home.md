@@ -6,8 +6,12 @@
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
  * Item 1: AI in practice (lead by Steve and John)
-   * https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+   * Article: https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
+   * Book: Artificial Intelligence in Practice: How 50 Successful Companies Used AI and Machine Learning to Solve Problems by Bernard Marr
  * Item 2: TBD
+   * Tesla had 'autonomous driving' day on 4/23 - is it online?
+   * Watch some other online item
+   * Some new technical paper?
 
 --------------------------------------------------------------------------
 
