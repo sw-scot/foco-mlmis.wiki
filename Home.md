@@ -11,7 +11,7 @@
  * Item 2: TBD
    * Tesla had 'autonomous driving' day on 4/23 - is it online?
    * Watch some other online item
-   * Some new technical paper?
+   * Some new technical paper? Or some practical application (Alexa?)
 
 --------------------------------------------------------------------------
 
