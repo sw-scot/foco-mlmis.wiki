@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #28
 
-**Date:** May ??, 2019   5:30p - 7:00p (late discussion until 8PM)
+**Date:** May 22, 2019   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** TBD
 
@@ -10,8 +10,7 @@
    * Book: Artificial Intelligence in Practice: How 50 Successful Companies Used AI and Machine Learning to Solve Problems by Bernard Marr
  * Item 2: TBD
    * Tesla had 'autonomous driving' day on 4/23 - is it online?
-   * Watch some other online item
-   * Some new technical paper? Or some practical application (Alexa?)
+   * Learn about Alexa or another 'practical' AI application
 
 --------------------------------------------------------------------------
 
