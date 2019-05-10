@@ -2,7 +2,7 @@
 
 **Date:** May 29, 2019   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Microsoft (2nd floor above Himalayan Bistro)
+**Location:** Microsoft (2nd floor above Himalayan Bistro) 2720 Council Tree Ave #290, Fort Collins
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
  * Item 1: AI in practice (lead by Steve and John)
