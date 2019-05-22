@@ -10,6 +10,8 @@
    * Book: Artificial Intelligence in Practice: How 50 Successful Companies Used AI and Machine Learning to Solve Problems by Bernard Marr
  * Item 2: Tesla autonomous driving
    * Tesla had 'autonomous driving' day on 4/23: https://www.businessinsider.com/tesla-autonomy-investor-day-live-updates-event-details-elon-musk-self-driving-2019-4
+   * Hardware: https://www.youtube.com/watch?v=aZK1fARxYsE
+   * Neural networks: https://www.youtube.com/watch?v=PVCI1HJCV_I
    * Semi-technical description of new Tesla silicon: https://electrek.co/2019/01/04/tesla-leaks-hardware-3-self-driving-computer/
       * Mentions GoogLeNet as basis for model: https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Szegedy_Going_Deeper_With_2015_CVPR_paper.pdf
 
