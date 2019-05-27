@@ -8,6 +8,7 @@
  * Item 1: AI in practice (lead by Steve and John)
    * Article: https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#5c5a6b917502
    * More recent article: https://www.forbes.com/sites/bernardmarr/2018/08/20/10-amazing-examples-of-how-deep-learning-ai-is-used-in-practice/#2d068fb0f98a
+   * 3 minute intro video by Marr: https://www.bernardmarr.com/default.asp?contentID=1314
    * Book: Artificial Intelligence in Practice: How 50 Successful Companies Used AI and Machine Learning to Solve Problems by Bernard Marr
  * Item 2: Tesla autonomous driving
    * Tesla had 'autonomous driving' day on 4/23: https://www.businessinsider.com/tesla-autonomy-investor-day-live-updates-event-details-elon-musk-self-driving-2019-4
