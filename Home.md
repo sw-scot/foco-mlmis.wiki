@@ -1,3 +1,20 @@
+# FOCO MLMI Symposium Meeting #29
+
+**Date:** June 26th, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** TBD
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
+ * Item 1: Constructivist Artificial Intelligence
+   * Overview of Thorisson's work, including 21 minute video: http://www.ru.is/kennarar/thorisson/
+   * Review of the book 'Made-up Minds': https://pdfs.semanticscholar.org/46a6/ac0b0a215f2f1abb37352cfd102eef8afe77.pdf
+   * MIRI Interview: https://intelligence.org/2014/09/14/kris-thorisson/
+   
+ * Item 2: Google WaveNet
+   * 2016 paper: https://arxiv.org/abs/1609.03499
+   * Recent updates overview: https://venturebeat.com/2019/02/21/google-cloud-text-to-speech-adds-31-wavenet-voices-7-languages-and-dialects/
+
+--------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #28
 
 **Date:** May 29, 2019   5:30p - 7:00p (late discussion until 8PM)
