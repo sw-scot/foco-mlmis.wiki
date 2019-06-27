@@ -1,3 +1,15 @@
+# FOCO MLMI Symposium Meeting #30
+
+**Date:** July 31st, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** TDP
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
+ * Item 1: CVPR report by Bogdan
+ * Item 2: IJCNN report by Steve
+ * AI: find idea list from a while back and add here again
+
+--------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #29
 
 **Date:** June 26th, 2019   5:30p - 7:00p (late discussion until 8PM)
@@ -9,10 +21,22 @@
    * Overview of Thorisson's work, including 21 minute video: http://www.ru.is/kennarar/thorisson/
    * Review of the book 'Made-up Minds': https://pdfs.semanticscholar.org/46a6/ac0b0a215f2f1abb37352cfd102eef8afe77.pdf
    * MIRI Interview: https://intelligence.org/2014/09/14/kris-thorisson/
+   * Meeting notes: 
+      * Ali noted Policy sketches can model different action choices given states of the world
+      * Modular multitask reinforcement learning with policy sketches
+      * Neuro AI lab at Stanford bridging sensory to higher cognition
+      * HAI (Human-centered artificial intelligence) at Stanford (Bill Gates was keynote speaker at conference)
+      * CVPR best student paper is related to some extent
    
  * Item 2: Google WaveNet
    * 2016 paper: https://arxiv.org/abs/1609.03499
    * Recent updates overview: https://venturebeat.com/2019/02/21/google-cloud-text-to-speech-adds-31-wavenet-voices-7-languages-and-dialects/
+   * Meeting notes:
+      * Newest approach called Tacotron2 merges Tacotron with Wavenet
+
+ * Other Meeting notes:
+   * Hinton and LeCun talked recently gave talks for Turing award that are worth watching.
+   * There is an upcoming talk from LeCun about deep learning: Thursday July 11th ACM talk "The Power Limits of Deep Learning"
 
 --------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #28
