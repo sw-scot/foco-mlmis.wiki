@@ -2,12 +2,14 @@
 
 **Date:** July 31st, 2019   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Advantest
+**Location:** Advantest. 4700 Innovation Drive, Unit D (southeast building of four).  Attendees will need to knock on the front door to get in.
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
  * Item 1: CVPR report by Bogdan
  * Item 2: IJCNN report by Steve
+   * Full agenda with abstracts (large): https://www.ijcnn.org/assets/docs/IJCNN%202019ProgramWithAbstracts.pdf
  * AI: find idea list from a while back and add here again
+   * Note that the ideas from meeting #25 in Feb 2019 have been covered
 
 --------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #29
