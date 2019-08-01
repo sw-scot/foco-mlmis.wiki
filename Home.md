@@ -5,7 +5,7 @@
 **Location:** Council Tree Library 
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
- * Item 1: 
+ * Item 1: Recent MIRI topic
  * Item 2: 
 
 --------------------------------------------------------------------------
