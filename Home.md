@@ -1,3 +1,14 @@
+# FOCO MLMI Symposium Meeting #31
+
+**Date:** August ??, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Council Tree Library 
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
+ * Item 1: 
+ * Item 2: 
+
+--------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #30
 
 **Date:** July 31st, 2019   5:30p - 7:00p (late discussion until 8PM)
