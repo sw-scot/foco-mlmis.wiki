@@ -5,8 +5,11 @@
 **Location:** Council Tree Library 
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
- * Item 1: Recent MIRI topic
- * Item 2: 
+ * Item 1: “Risks from Learned Optimization in Advanced Machine Learning Systems”
+   * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=affea217d9&e=f1ffe78e14
+ * Item 2: Claire Zabel and Luke Muehlhauser: there's a pressing need for security professionals in AI safety and biosecurity. 
+   * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=b78c6ab844&e=f1ffe78e14       
+ * Note: Are there videos for these? Should we regularly do a 20-30 minute video each meeting? Can we find video from IJCNN about Ethics in AI?
 
 --------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #30
