@@ -1,8 +1,8 @@
 # FOCO MLMI Symposium Meeting #31
 
-**Date:** August ??, 2019   5:30p - 7:00p (late discussion until 8PM)
+**Date:** August 21, 2019   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Council Tree Library 
+**Location:** AMD (3rd floor, 2950 E Harmony Rd, Fort Collins)
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
  * Item 1: “Risks from Learned Optimization in Advanced Machine Learning Systems”
