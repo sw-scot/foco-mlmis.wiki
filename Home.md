@@ -1,3 +1,17 @@
+# FOCO MLMI Symposium Meeting #32
+
+**Date:** September 18th, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** AMD (3rd floor, 2950 E Harmony Rd, Fort Collins)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
+ * Item 1: Claire Zabel and Luke Muehlhauser: there's a pressing need for security professionals in AI safety and biosecurity. 
+   * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=b78c6ab844&e=f1ffe78e14       
+ * Item 2: Watch Turing award winner videos (Hinton and Le Cun after intros)
+
+ * Please share video view ideas for the future...
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #31
 
 **Date:** August 21, 2019   5:30p - 7:00p (late discussion until 8PM)
