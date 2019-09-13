@@ -6,8 +6,12 @@
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of 2 agenda items based on attendee interest and conflicts
  * Item 1: Claire Zabel and Luke Muehlhauser: there's a pressing need for security professionals in AI safety and biosecurity. 
-   * https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=b78c6ab844&e=f1ffe78e14       
+   * Article: https://intelligence.us5.list-manage.com/track/click?u=353906382677fa789a483ba9e&id=b78c6ab844&e=f1ffe78e14       
  * Item 2: Watch Turing award winner videos (Hinton and Le Cun after intros)
+   * 6 minute overview: https://awards.acm.org/about/2018-turing
+   * Full video: https://www.youtube.com/watch?v=VsnQf7exv5I
+ * Item 3: Jack Ma and Elon Musk debate
+   * Full video: https://www.youtube.com/watch?v=f3lUEnMaiAU
 
  * Please share video view ideas for the future...
 
