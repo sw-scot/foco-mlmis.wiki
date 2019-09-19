@@ -1,16 +1,16 @@
 # FOCO MLMI Symposium Meeting #33
 
-**Date:** October ??th, 2019   5:30p - 7:00p (late discussion until 8PM)
+**Date:** October 16th, 2019   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** AMD (3rd floor, 2950 E Harmony Rd, Fort Collins)
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1:
+ * Item 1: Yann LeCun's comment about self-supervised learning is interesting, is there a paper or video?
 
- * Item 2:
+ * Item 2: Reinforcement learning? AlphaGo? Sutton textbook. Can Dan find a good video?
 
- * Please share video view ideas for the future...
+ * Please share video viewing ideas for the future...
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #32
