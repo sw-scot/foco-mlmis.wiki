@@ -7,6 +7,7 @@
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 1: Yann LeCun's comment about self-supervised learning is interesting, is there a paper or video?
+   * This looks like a nice overview: https://project.inria.fr/paiss/files/2018/07/zisserman-self-supervised.pdf
 
  * Item 2: Reinforcement learning? AlphaGo? Sutton textbook. Can Dan find a good video?
 
