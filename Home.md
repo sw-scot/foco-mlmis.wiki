@@ -1,3 +1,18 @@
+# FOCO MLMI Symposium Meeting #33
+
+**Date:** October ??th, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** AMD (3rd floor, 2950 E Harmony Rd, Fort Collins)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1:
+
+ * Item 2:
+
+ * Please share video view ideas for the future...
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #32
 
 **Date:** September 18th, 2019   5:30p - 7:00p (late discussion until 8PM)
@@ -10,6 +25,7 @@
  * Item 2: Watch Turing award winner videos (Hinton and Le Cun after intros)
    * 6 minute overview: https://awards.acm.org/about/2018-turing
    * Full video: https://www.youtube.com/watch?v=VsnQf7exv5I
+   * And we talked about: https://languagelog.ldc.upenn.edu/nll/?p=22
  * Item 3: Jack Ma and Elon Musk debate
    * Full video: https://www.youtube.com/watch?v=f3lUEnMaiAU
 
