@@ -9,7 +9,12 @@
  * Item 1: Yann LeCun's comment about self-supervised learning is interesting, is there a paper or video?
    * This looks like a nice overview: https://project.inria.fr/paiss/files/2018/07/zisserman-self-supervised.pdf
 
- * Item 2: Reinforcement learning? AlphaGo? Sutton textbook. Can Dan find a good video?
+ * Item 2: Reinforcement learning course overview
+   * https://www.coursera.org/learn/fundamentals-of-reinforcement-learning/home/welcome
+   * Which is part of this specialization:https://www.coursera.org/specializations/reinforcement-learning
+   * Sutton's 500 page textbook: http://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf
+
+ * Cognitive Neuroscience overview
 
  * Please share video viewing ideas for the future...
 
