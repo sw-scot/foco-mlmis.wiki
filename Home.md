@@ -14,7 +14,7 @@
    * Which is part of this specialization:https://www.coursera.org/specializations/reinforcement-learning
    * Sutton's 500 page textbook: http://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf
 
- * Cognitive Neuroscience overview
+ * Item 3: Intro and recent slides for CSU PSY 458: Cognitive Neuroscience, including deep dive in 'where' part of vision system.
 
  * Please share video viewing ideas for the future...
 
