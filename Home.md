@@ -1,3 +1,20 @@
+# FOCO MLMI Symposium Meeting #34
+
+**Date:** November 6th, 2019   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** AMD (3rd floor, 2950 E Harmony Rd, Fort Collins)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Penrose and quantum computing in the brain
+
+ * Item 2: Finish video of Ned Block and discuss (we can just watch in meeting)
+
+ * Item 3: Jeff Hawkins
+
+ * Please share video viewing ideas for the future...
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #33
 
 **Date:** October 16th, 2019   5:30p - 7:00p (late discussion until 8PM)
@@ -15,6 +32,7 @@
    * Sutton's 500 page textbook: http://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf
 
  * Item 3: Intro and recent slides for CSU PSY 458: Cognitive Neuroscience, including deep dive in 'where' part of vision system.
+   * Ned Block: https://www.youtube.com/watch?v=6lHHxcxurhQ
 
  * Please share video viewing ideas for the future...
 
