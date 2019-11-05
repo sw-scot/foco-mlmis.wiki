@@ -7,10 +7,13 @@
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 1: Penrose and quantum computing in the brain
+   * Google Tech Talk from 2008 discussing possible quantum effects in brain (32:33 starts good slide): https://www.youtube.com/watch?v=4qAIPC7vG3Y
 
  * Item 2: Finish video of Ned Block and discuss (we can just watch in meeting)
+   * Google Tech Talk by Ned Block on Consciousness and why AI may not work: https://www.youtube.com/watch?v=6lHHxcxurhQ&t=1441s
 
  * Item 3: Jeff Hawkins
+   * Nine minute overview of 'Thousand Brains Theory' of AI: https://www.youtube.com/watch?v=CJboNzwL6Co
 
  * Please share video viewing ideas for the future...
 
