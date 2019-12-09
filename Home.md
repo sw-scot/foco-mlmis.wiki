@@ -6,9 +6,14 @@
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: TBD
+ * Item 1: Google tackles the black box problem with Explainable AI (John + Steve)
+   * https://www.bbc.com/news/technology-50506431
 
- * Item 2: TBD
+ * Item 2: Frontline: In the Age of AI (Dan + Steve)
+   * https://www.youtube.com/watch?v=5dZ_lvDgevk
+
+ * Item 3: Using Sequence-to-Sequence Learning for Repairing C Vulnerabilities (Steve)
+   * https://arxiv.org/pdf/1912.02015.pdf
 
  * Please share video viewing ideas for the future...
 
