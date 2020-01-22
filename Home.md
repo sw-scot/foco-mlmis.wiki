@@ -6,9 +6,16 @@
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: TBD
+ * Item 1: A Deep Learning-based convergence accelerator for turbulent flows. By Scot
 
- * Item 2: TBD
+ * Item 2: Structural Language Models for Any-Code Generation. by Steve
+   * https://arxiv.org/abs/1910.00577
+
+ * Item 3: Safe Exploration and Corrigibility by Steve
+   * https://www.lesswrong.com/posts/87Y7w73phjBxnPyPD
+
+ * Item 4: Learning human objectives by evaluating hypothetical behaviours by Steve
+   * https://deepmind.com/blog/article/learning-human-objectives-by-evaluating-hypothetical-behaviours
 
  * Please share video viewing ideas for the future...
 
