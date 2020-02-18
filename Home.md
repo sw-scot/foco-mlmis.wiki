@@ -1,8 +1,8 @@
 # FOCO MLMI Symposium Meeting #37
 
-**Date:** February 19th (tentative), 2020   5:30p - 7:00p (late discussion until 8PM)
+**Date:** February 19th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Microsoft (tentative) (above Himalayan Bistro)
+**Location:** Microsoft (Winter Park Conference room) (above Himalayan Bistro)
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
@@ -10,10 +10,14 @@
 
  * Item 2: ADVERSARIAL EXAMPLES IN THE PHYSICAL WORLD
    * https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45471.pdf
+   * https://www.youtube.com/watch?v=RyEhb-KquEY
+
+ * Item 3: Multi-goal Grid World Learning Comparing Leela and Deep Q Network
 
  * Please share video viewing ideas for the future...
 
-------------------------------------------------------------------------------------------------------# FOCO MLMI Symposium Meeting #36
+------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #36
 
 **Date:** January 22nd, 2020   5:30p - 7:00p (late discussion until 8PM)
 
