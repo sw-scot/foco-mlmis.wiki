@@ -1,3 +1,21 @@
+# FOCO MLMI Symposium Meeting #38
+
+**Date:** March ??th, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Microsoft (Winter Park Conference room) (above Himalayan Bistro)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: A Deep Learning-based convergence accelerator for turbulent flows. By Scot
+
+ * Item 2: Proving program equivalence - Steve
+   * https://arxiv.org/abs/2002.06799
+
+ * Item 3: TBD
+
+ * Please share video viewing ideas for the future...
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #37
 
 **Date:** February 19th, 2020   5:30p - 7:00p (late discussion until 8PM)
