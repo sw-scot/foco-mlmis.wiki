@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #38
 
-**Date:** March ??th, 2020   5:30p - 7:00p (late discussion until 8PM)
+**Date:** March 11th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Microsoft (Winter Park Conference room) (above Himalayan Bistro)
 
