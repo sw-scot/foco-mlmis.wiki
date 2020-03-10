@@ -11,7 +11,9 @@
  * Item 2: Proving program equivalence - Steve
    * https://arxiv.org/abs/2002.06799
 
- * Item 3: TBD
+ * Item 3: Discuss comments on government regulation of AI:
+   * https://www.federalregister.gov/documents/2020/01/13/2020-00261/request-for-comments-on-a-draft-memorandum-to-the-heads-of-executive-departments-and-agencies
+   * https://www.whitehouse.gov/wp-content/uploads/2020/01/Draft-OMB-Memo-on-Regulation-of-AI-1-7-19.pdf
 
  * Please share video viewing ideas for the future...
 
