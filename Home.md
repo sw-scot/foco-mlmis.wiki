@@ -2,7 +2,7 @@
 
 **Date:** March 11th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Microsoft (Winter Park Conference room) (above Himalayan Bistro)
+**Location:** Microsoft (Winter Park Conference room) 2720 Council Tree Ave #290, Fort Collins (above Himalayan Bistro)
 
  * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
 
