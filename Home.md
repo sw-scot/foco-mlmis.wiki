@@ -1,5 +1,23 @@
 # FOCO MLMI Symposium Meeting #38
 
+**Date:** April 15th, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** AMD (3rd floor, 2950 E Harmony Rd, Fort Collins)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: View a video or 2 from GTC Digital
+   * https://news.developer.nvidia.com/gtc-2020-shifts-to-online-event-gtc-digital/
+
+ * Item 2: TBD
+
+ * Item 3: Discuss HW future for AI/ML
+
+ * Please share video viewing ideas for the future...
+
+------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #38
+
 **Date:** March 11th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Microsoft (Winter Park Conference room) 2720 Council Tree Ave #290, Fort Collins (above Himalayan Bistro)
