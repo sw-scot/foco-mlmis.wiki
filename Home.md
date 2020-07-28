@@ -1,3 +1,27 @@
+# FOCO MLMI Symposium Meeting #40
+
+**Date:** July 29th, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Microsoft Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Deep deterministic policy gradient
+   * https://arxiv.org/pdf/1509.02971.pdf
+
+ * Item 2: ICSE overview
+   * I presented our SequenceR work on automated program repair at this virtual conference and attended some talks and events virtually. (I won't go over SequenceR again, as we've discussed that previously)
+   * The full program is here: https://2020.icse-conferences.org/program/program-icse-2020
+   * An interesting Keynote about software safety starts at 41:45 here: https://www.youtube.com/watch?v=5npRz-C2EHU
+   * My 6-minute SequenceR summary: https://www.youtube.com/watch?v=YsFEE4Xfd_E&t=2s
+
+ * Item 3: AI Research Considerations for Human Existential Safety (ARCHES)
+   * From MIRI/CHAI the full - long - paper is here: https://arxiv.org/pdf/2006.04948.pdf
+   * A brief overview of the paper from Lesswrong is here: https://www.alignmentforum.org/posts/gToGqwS9z2QFvwJ7b/an-103-arches-an-agenda-for-existential-safety-and-combining
+
+ * Please share video viewing ideas for the future...
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #39
 
 **Date:** April 15th, 2020   5:30p - 7:00p (late discussion until 8PM)
