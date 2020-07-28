@@ -4,7 +4,7 @@
 
 **Location:** Microsoft Teams meeting (refer to email)
 
- * 5:30-5:40: Socializing, grab pizza, come to order, discuss order of agenda items based on attendee interest and conflicts
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 1: Deep deterministic policy gradient
    * https://arxiv.org/pdf/1509.02971.pdf
