@@ -1,3 +1,20 @@
+# FOCO MLMI Symposium Meeting #41
+
+**Date:** August ?, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Microsoft Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Bogdan CVPR summary
+
+ * Item 2: 
+
+ * Item 3: 
+
+ * Please share video viewing ideas for the future...
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #40
 
 **Date:** July 29th, 2020   5:30p - 7:00p (late discussion until 8PM)
