@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #41
 
-**Date:** August ?, 2020   5:30p - 7:00p (late discussion until 8PM)
+**Date:** August 26th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Microsoft Teams meeting (refer to email)
 
@@ -8,11 +8,19 @@
 
  * Item 1: Bogdan CVPR summary
 
- * Item 2: 
-
- * Item 3: 
+ * Item 2: The brain and computation
+   * Andy will send out 6 or 7 discussion questions before the meeting
+   * Steve will create updated estimate of TFlops for a brain
+     * Estimate compute power needed to model the brain
+     * Discuss Quantum computation possibility
+   * Dan will summarize: https://www.sciencealert.com/neuroscientists-think-they-ve-found-an-entirely-new-form-of-neural-communication
 
  * Please share video viewing ideas for the future...
+   * Neuromorphic computing
+   * Sensing systems
+   * Update on human eye and image processing
+     * Photon to neuron by Philip Nelson
+   * https://www.amazon.com/Students-Guide-Cognitive-Neuroscience/dp/1848722729
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #40
