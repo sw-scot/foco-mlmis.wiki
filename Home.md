@@ -20,7 +20,7 @@
    * Sensing systems
    * Update on human eye and image processing
      * Photon to neuron by Philip Nelson
-   * https://www.amazon.com/Students-Guide-Cognitive-Neuroscience/dp/1848722729
+   * Textbook for CSU cognitive neuroscience class: https://www.amazon.com/Students-Guide-Cognitive-Neuroscience/dp/1848722729
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #40
