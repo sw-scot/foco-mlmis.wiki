@@ -1,3 +1,24 @@
+# FOCO MLMI Symposium Meeting #42
+
+**Date:** September 23rd, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Microsoft Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Bogdan may present on Differentiable rendering?
+
+ * Item 2: Andy's slides on the brain and higher level processing
+
+ * Item 3: Neuralink?
+
+ * Item 4: Spirited discussion about future topics
+
+ * Please share video viewing ideas for the future...
+   * Multimodal learning Intro to event cameras? 
+   * Neuromporphic computing?
+   
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #41
 
 **Date:** August 26th, 2020   5:30p - 7:00p (late discussion until 8PM)
