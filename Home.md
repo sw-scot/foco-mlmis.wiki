@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #42
 
-**Date:** September 23rd, 2020   5:30p - 7:00p (late discussion until 8PM)
+**Date:** September 30th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Microsoft Teams meeting (refer to email)
 
