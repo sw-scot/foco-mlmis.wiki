@@ -10,7 +10,8 @@
 
  * Item 2: Andy's slides on the brain and higher level processing
 
- * Item 3: Neuralink?
+ * Item 3: Neuralink
+   * Main presentation followed by Q&A: https://www.youtube.com/watch?v=DVvmgjBL74w
 
  * Item 4: Spirited discussion about future topics
 
