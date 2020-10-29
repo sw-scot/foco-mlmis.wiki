@@ -1,3 +1,24 @@
+# FOCO MLMI Symposium Meeting #44
+
+**Date:** November 18th, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Mine from emails...please find ideas...
+
+ * Item 2: Bogdan Neural rendering
+
+ * Item 3: Andy?
+
+ * Item 4: Spirited discussion about future topics
+
+ * Please share video viewing ideas for the future...
+   * Multimodal learning Intro to event cameras? 
+   * Neuromporphic computing?
+   * December meeting on 16th?
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #43
 
 **Date:** October 28th, 2020   5:30p - 7:00p (late discussion until 8PM)
