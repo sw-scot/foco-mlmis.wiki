@@ -6,7 +6,9 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: Mine from emails...please find ideas...
+ * Item 1: MIT machine learning to detect COVID from cough
+   * Article: https://news.mit.edu/2020/covid-19-cough-cellphone-detection-1029
+   * Paper published in IEEE Engineering in Medicine and Biology Society
 
  * Item 2: Bogdan Neural rendering
 
