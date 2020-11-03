@@ -8,7 +8,7 @@
 
  * Item 1: MIT machine learning to detect COVID from cough
    * Article: https://news.mit.edu/2020/covid-19-cough-cellphone-detection-1029
-   * Paper published in IEEE Engineering in Medicine and Biology Society
+   * Paper published in IEEE Engineering in Medicine and Biology Society: https://www.embs.org/ojemb/articles/covid-19-artificial-intelligence-diagnosis-using-only-cough-recordings/
 
  * Item 2: Bogdan Neural rendering
 
