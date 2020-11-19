@@ -1,3 +1,22 @@
+# FOCO MLMI Symposium Meeting #45
+
+**Date:** December 16th, 2020   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Bogdan Neural rendering and computer graphics
+
+ * Item 2: 
+
+ * Item 3: Spirited discussion about future topics
+
+ * Please share video viewing ideas for the future...
+   * Multimodal learning Intro to event cameras? 
+   * Neuromporphic computing?
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #44
 
 **Date:** November 18th, 2020   5:30p - 7:00p (late discussion until 8PM)
