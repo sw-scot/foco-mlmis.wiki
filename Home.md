@@ -8,7 +8,7 @@
 
  * Item 1: Bogdan Neural rendering and computer graphics
 
- * Item 2: 
+ * Item 2: TBD - please send emails about interesting articles, new stories, or videos
 
  * Item 3: Spirited discussion about future topics
 
