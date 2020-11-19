@@ -2,7 +2,7 @@
 
 **Date:** December 16th, 2020   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Skype meeting (refer to email)
+**Location:** MS Teams meeting (refer to email)
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
