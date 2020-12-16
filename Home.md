@@ -6,15 +6,20 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: Bogdan Neural rendering and computer graphics
+ * Item 1: On the Measure of Intelligence
+   * https://arxiv.org/pdf/1911.01547.pdf
 
- * Item 2: TBD - please send emails about interesting articles, new stories, or videos
+ * Item 2: Timnit Gebru paper and Google departure
+   * https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/
 
- * Item 3: Spirited discussion about future topics
+ * Item 3: Motion models for image animation
+   * Related to Bogdan's recent neural rendering presentations
+   * https://aliaksandrsiarohin.github.io/first-order-model-website/
 
  * Please share video viewing ideas for the future...
    * Multimodal learning Intro to event cameras? 
    * Neuromporphic computing?
+   * Neural Rendering
    * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #44
