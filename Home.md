@@ -15,6 +15,7 @@
  * Item 3: Motion models for image animation
    * Related to Bogdan's recent neural rendering presentations
    * https://aliaksandrsiarohin.github.io/first-order-model-website/
+   * Youtube: https://youtu.be/u-0cQ-grXBQ
 
  * Please share video viewing ideas for the future...
    * Multimodal learning Intro to event cameras? 
