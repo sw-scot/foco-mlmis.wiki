@@ -1,3 +1,24 @@
+# FOCO MLMI Symposium Meeting #46
+
+**Date:** January 20th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** MS Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Bogdan's Neural rendering?
+
+ * Item 2: Inpainting with AI
+   * https://www.nvidia.com/research/inpainting/
+
+ * Item 3: AI models targeting abstract reasoning (Steve start email thread?)
+
+ * Please share video viewing ideas for the future...
+   * Multimodal learning Intro to event cameras? 
+   * Neuromporphic computing?
+   * Neural Rendering
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #45
 
 **Date:** December 16th, 2020   5:30p - 7:00p (late discussion until 8PM)
