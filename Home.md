@@ -11,7 +11,8 @@
  * Item 2: Inpainting with AI
    * https://www.nvidia.com/research/inpainting/
 
- * Item 3: AI models targeting abstract reasoning (Steve start email thread?)
+ * Item 3: AI models targeting abstract reasoning
+   * Analysis of Kaggle ARC competition, good general overview of attempts at reasoning: https://www.youtube.com/watch?v=K5KDZLHsr1o
 
  * Please share video viewing ideas for the future...
    * Multimodal learning Intro to event cameras? 
