@@ -1,3 +1,23 @@
+# FOCO MLMI Symposium Meeting #47
+
+**Date:** February ?th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** MS Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Bogdan?
+
+ * Item 2: Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+
+ * Item 3: How to train without backprop: https://beyondbackprop.github.io/
+
+ * Please share video viewing ideas for the future...
+   * Multimodal learning Intro to event cameras? 
+   * Neuromporphic computing?
+   * Neural Rendering
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #46
 
 **Date:** January 20th, 2021   5:30p - 7:00p (late discussion until 8PM)
@@ -10,6 +30,8 @@
 
  * Item 2: Inpainting with AI
    * https://www.nvidia.com/research/inpainting/
+
+ * Item 2.5: GPT-3: https://play.aidungeon.io/main/home
 
  * Item 3: AI models targeting abstract reasoning
    * Analysis of Kaggle ARC competition, good general overview of attempts at reasoning: https://www.youtube.com/watch?v=K5KDZLHsr1o
