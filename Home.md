@@ -1,10 +1,16 @@
 # FOCO MLMI Symposium Meeting #47
 
-**Date:** February ?th, 2021   5:30p - 7:00p (late discussion until 8PM)
+**Date:** February 17th, 2021   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** MS Teams meeting (refer to email)
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * AI Safety - send emails?
+   * What MIRI news has been sent lately?
+     * https://intelligence.org/
+     * Overview of AI proposals: https://arxiv.org/abs/2012.07532
+   * AI/ASI and the Fermi Paradox?
 
  * Item 1: Bogdan?
 
