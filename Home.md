@@ -6,17 +6,16 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * AI Safety - send emails?
-   * What MIRI news has been sent lately?
-     * https://intelligence.org/
-     * Overview of AI proposals: https://arxiv.org/abs/2012.07532
+ * Item 1: AI Safety
+     * MIRIx home page: https://intelligence.org/
+     * Overview of 11 proposals for safe AI: https://arxiv.org/abs/2012.07532
    * AI/ASI and the Fermi Paradox?
 
- * Item 1: Bogdan?
+ * Item 2: Bogdan ML course update?
 
- * Item 2: Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+ * Item 3: Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
 
- * Item 3: How to train without backprop: https://beyondbackprop.github.io/
+ * Item 4: How to train without backprop: https://beyondbackprop.github.io/
 
  * Please share video viewing ideas for the future...
    * Multimodal learning Intro to event cameras? 
