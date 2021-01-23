@@ -9,6 +9,7 @@
  * Item 1: AI Safety
      * MIRIx home page: https://intelligence.org/
      * Overview of 11 proposals for safe AI: https://arxiv.org/abs/2012.07532
+         * Related video including the author: https://www.youtube.com/watch?v=jn8eqpMLFlQ
    * AI/ASI and the Fermi Paradox?
 
  * Item 2: Bogdan ML course update?
