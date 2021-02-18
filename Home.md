@@ -1,3 +1,34 @@
+# FOCO MLMI Symposium Meeting #48
+
+**Date:** March 24th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** MS Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: AI Safety
+   * Find a well-cited paper with youtube video for discussion
+
+ * Item 2: AI/ASI and the Fermi Paradox?
+   * Find an interesting link.
+
+ * Item 3: Bogdan ML course update
+   * NRF (Neural Radiance Field)
+   * Object recognition
+   * Or something similar...
+
+ * Open to the public CSU Vision meeting:
+   * Web page: https://www.cs.colostate.edu/~vision/seminar/yr2021spring.php
+   * Zoom link for Wednesday: 
+
+ * Please share video viewing ideas for the future...
+   * Multimodal learning Intro to event cameras? 
+   * Neuromporphic computing?
+   * Neural Rendering
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+   * How to train without backprop: https://beyondbackprop.github.io/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #47
 
 **Date:** February 17th, 2021   5:30p - 7:00p (late discussion until 8PM)
