@@ -9,9 +9,10 @@
  * Item 1: TBD - Boston dynamics? 
 
  * Item 2: AI/ASI and the Fermi Paradox
-   * Discuss whether limits of computation favor very cold (matter constrained) computation or very hot (energy constrained) computation.
+   * Discuss whether limits of computation favor very cold (matter constrained) computation or hot (energy constrained) computation.
    * Discuss Dyson spheres but also cultural stability points.
-   * Aestivation (hibernation from heat) hypothesis: https://en.wikipedia.org/wiki/Aestivation_hypothesis
+   * Aestivation (inactivity during times of heat) hypothesis: https://en.wikipedia.org/wiki/Aestivation_hypothesis
+   * Rebuttal to Aestivation hypothesis: https://arxiv.org/abs/1902.06730
 
  * Please share video viewing ideas for the future...
    * Open to the public CSU Vision meeting: https://www.cs.colostate.edu/~vision/seminar/yr2021spring.php
