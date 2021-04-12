@@ -1,3 +1,24 @@
+# FOCO MLMI Symposium Meeting #49
+
+**Date:** April 14th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** MS Teams meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: TBD - Boston dynamics? 
+
+ * Item 2: AI/ASI and the Fermi Paradox
+   * Discuss whether limits of computation favor very cold (matter constrained) computation or very hot (energy constrained) computation.
+   * Discuss Dyson spheres but also cultural stability points.
+   * Aestivation (hibernation from heat) hypothesis: https://en.wikipedia.org/wiki/Aestivation_hypothesis
+
+ * Please share video viewing ideas for the future...
+   * Open to the public CSU Vision meeting: https://www.cs.colostate.edu/~vision/seminar/yr2021spring.php
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+   * How to train without backprop: https://beyondbackprop.github.io/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #48
 
 **Date:** March 24th, 2021   5:30p - 7:00p (late discussion until 8PM)
