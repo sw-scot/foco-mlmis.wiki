@@ -6,7 +6,7 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: TBD - Boston dynamics? 
+ * Item 1: TBD - Boston dynamics? https://www.cbsnews.com/video/boston-dynamics-robots-humans-animals-60-minutes-2021-03-28/
 
  * Item 2: AI/ASI and the Fermi Paradox
    * Discuss whether limits of computation favor very cold (matter constrained) computation or hot (energy constrained) computation.
