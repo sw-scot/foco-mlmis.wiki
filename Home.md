@@ -1,3 +1,30 @@
+# FOCO MLMI Symposium Meeting #50
+
+**Date:** May 19?th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Overview of CSU posters
+   * Each attendee please select one poster to discuss from the link below
+   * https://colostate-my.sharepoint.com/:f:/g/personal/steveko_colostate_edu/EiCDU0WxwvxIvgIcO-RhKf0B4mYCSSBg0JDQ_Mk35BKRCA
+
+ * Item 2: Andrew's senior project about ML for stock prediction WRT sentiment analysis?
+   * Dan present.
+
+ * Item 3: Should we discuss living in a simulation, or is it too hypothetical?
+   * https://www.scientificamerican.com/article/confirmed-we-live-in-a-simulation/
+
+ * Item 4: Recent Judiciary report about 'is big tech too big?'
+   * Full report: https://judiciary.house.gov/uploadedfiles/competition_in_digital_markets.pdf
+
+ * Please share video viewing ideas for the future...
+   * Open to the public CSU Vision meeting: https://www.cs.colostate.edu/~vision/seminar/yr2021spring.php
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+   * How to train without backprop: https://beyondbackprop.github.io/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #49
 
 **Date:** April 14th, 2021   5:30p - 7:00p (late discussion until 8PM)
