@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #50
 
-**Date:** May 19?th, 2021   5:30p - 7:00p (late discussion until 8PM)
+**Date:** May 19th, 2021   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Skype meeting (refer to email)
 
