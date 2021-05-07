@@ -8,7 +8,8 @@
 
  * Item 1: Overview of CSU posters
    * Each attendee please select one poster to discuss from the link below
-   * https://colostate-my.sharepoint.com/:f:/g/personal/steveko_colostate_edu/EiCDU0WxwvxIvgIcO-RhKf0B4mYCSSBg0JDQ_Mk35BKRCA
+   * Graduate research symposium posters: https://colostate-my.sharepoint.com/:f:/g/personal/steveko_colostate_edu/EiCDU0WxwvxIvgIcO-RhKf0B4mYCSSBg0JDQ_Mk35BKRCA
+   * CS793 (graduate research project) posters: https://www.cs.colostate.edu/~sangmi/CS793-Spring21-Schedule.html
 
  * Item 2: Andrew's senior project about ML for stock prediction WRT sentiment analysis?
    * Dan present.
