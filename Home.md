@@ -8,17 +8,16 @@
 
  * Item 1: Overview of CSU posters
    * Each attendee please select one poster to discuss from the link below
-   * Graduate research symposium posters: https://colostate-my.sharepoint.com/:f:/g/personal/steveko_colostate_edu/EiCDU0WxwvxIvgIcO-RhKf0B4mYCSSBg0JDQ_Mk35BKRCA
+   * Graduate research symposium posters: https://colostate-my.sharepoint.com/personal/steveko_colostate_edu/_layouts/15/onedrive.aspx?originalPath=aHR0cHM6Ly9jb2xvc3RhdGUtbXkuc2hhcmVwb2ludC5jb20vOmY6L2cvcGVyc29uYWwvc3RldmVrb19jb2xvc3RhdGVfZWR1L0VpQ0RVMFd4d3Z4SXZnSWNPLVJoS2YwQjRtWUNTU0JnMEpEUV9NazM1QktSQ0E%5FcnRpbWU9V2Vsbjg0RVoyVWc&id=%2Fpersonal%2Fsteveko%5Fcolostate%5Fedu%2FDocuments%2FGradSymposium2021Spring%2FPresentersAndAbstracts%2Epdf&parent=%2Fpersonal%2Fsteveko%5Fcolostate%5Fedu%2FDocuments%2FGradSymposium2021Spring 
    * CS793 (graduate research project) posters: https://www.cs.colostate.edu/~sangmi/CS793-Spring21-Schedule.html
 
- * Item 2: Andrew's senior project about ML for stock prediction WRT sentiment analysis?
-   * Dan present.
-
- * Item 3: Should we discuss living in a simulation, or is it too hypothetical?
+ * Item 2: Living in a simulation
    * https://www.scientificamerican.com/article/confirmed-we-live-in-a-simulation/
 
- * Item 4: Recent Judiciary report about 'is big tech too big?'
+ * Item 3: Recent Judiciary report about 'is big tech too big?'
    * Full report: https://judiciary.house.gov/uploadedfiles/competition_in_digital_markets.pdf
+
+ * Item 4: MIRI newsletter (see email)
 
  * Please share video viewing ideas for the future...
    * Open to the public CSU Vision meeting: https://www.cs.colostate.edu/~vision/seminar/yr2021spring.php
