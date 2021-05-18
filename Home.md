@@ -8,7 +8,7 @@
 
  * Item 1: Overview of CSU posters
    * Each attendee please select one poster to discuss from the link below
-   * Graduate research symposium posters: https://colostate-my.sharepoint.com/personal/steveko_colostate_edu/_layouts/15/onedrive.aspx?originalPath=aHR0cHM6Ly9jb2xvc3RhdGUtbXkuc2hhcmVwb2ludC5jb20vOmY6L2cvcGVyc29uYWwvc3RldmVrb19jb2xvc3RhdGVfZWR1L0VpQ0RVMFd4d3Z4SXZnSWNPLVJoS2YwQjRtWUNTU0JnMEpEUV9NazM1QktSQ0E%5FcnRpbWU9V2Vsbjg0RVoyVWc&id=%2Fpersonal%2Fsteveko%5Fcolostate%5Fedu%2FDocuments%2FGradSymposium2021Spring%2FPresentersAndAbstracts%2Epdf&parent=%2Fpersonal%2Fsteveko%5Fcolostate%5Fedu%2FDocuments%2FGradSymposium2021Spring 
+   * Graduate research symposium posters: Refer to PresentersAndAbstracts.pdf file in this directory: https://colostate-my.sharepoint.com/:f:/g/personal/steveko_colostate_edu/EiCDU0WxwvxIvgIcO-RhKf0B4mYCSSBg0JDQ_Mk35BKRCA
    * CS793 (graduate research project) posters: https://www.cs.colostate.edu/~sangmi/CS793-Spring21-Schedule.html
 
  * Item 2: Living in a simulation
