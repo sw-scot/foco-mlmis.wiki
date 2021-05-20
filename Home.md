@@ -1,3 +1,24 @@
+# FOCO MLMI Symposium Meeting #51
+
+**Date:** June 16th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: AI regulation email thread
+
+ * Item 2: Recent VRepair paper
+   * Using CWE category to aid in vulnerability repair in C code: https://arxiv.org/abs/2104.08308
+
+ * Item 3: Intel's Neuromorphic computing (Steve J?)
+   * How does it few one-shot learning so well?
+
+ * Please share video viewing ideas for the future...
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+   * How to train without backprop: https://beyondbackprop.github.io/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #50
 
 **Date:** May 19th, 2021   5:30p - 7:00p (late discussion until 8PM)
