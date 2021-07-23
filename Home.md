@@ -1,3 +1,24 @@
+# FOCO MLMI Symposium Meeting #52
+
+**Date:** July 28th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: AI regulation in the US
+   * Memorandum on "Guidance for Regulation of Artificial Intelligence Applications"
+     * Draft Memorandum open for comment until 3/13/2020: https://www.whitehouse.gov/wp-content/uploads/2020/01/Draft-OMB-Memo-on-Regulation-of-AI-1-7-19.pdf
+     * Final memo published 11/17/2020: https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-06.pdf
+     * Dan, John, Ahmed, and I drafted a reply to the draft discussing points related to 'non-regulatory approaches' and 'international cooperation' which may have been considered as these sections did change between the draft and final document.
+   * Overview of Administration Activities in Artificial Intelligence
+     * https://science.osti.gov/-/media/ascr/ascac/pdf/meetings/201903/Overview_of_the_American_AI_Initiative-201903.pdf?la=en&hash=F72C4E20EFC5A0864E0977C211811AAA88B5AB66
+
+ * Please share video viewing ideas for the future...
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+   * How to train without backprop: https://beyondbackprop.github.io/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #51
 
 **Date:** June 16th, 2021   5:30p - 7:00p (late discussion until 8PM)
@@ -11,8 +32,8 @@
  * Item 2: Recent VRepair paper
    * Using CWE category to aid in vulnerability repair in C code: https://arxiv.org/abs/2104.08308
 
- * Item 3: Intel's Neuromorphic computing (Steve J?)
-   * How does it few one-shot learning so well?
+ * Item 3: Intel's Neuromorphic computing (Steve J)
+   * How does it do one-shot learning so well?
 
  * Please share video viewing ideas for the future...
    * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
