@@ -1,3 +1,23 @@
+# FOCO MLMI Symposium Meeting #53
+
+**Date:** September 29th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: AI regulation in the US
+   * Steve can provide short update on short talk with Lynne Parker in August.
+     * AI industry impacts, symbolic reasoning, ongoing connection
+   * See meeting #52 notes for links related to this topic.
+
+ * Item 2: TBD
+
+ * Please share video viewing ideas for the future...
+   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
+   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
+   * How to train without backprop: https://beyondbackprop.github.io/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #52
 
 **Date:** July 28th, 2021   5:30p - 7:00p (late discussion until 8PM)
