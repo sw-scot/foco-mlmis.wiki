@@ -15,6 +15,7 @@
    * Highlights: https://techcrunch.com/2021/08/19/top-five-highlights-of-elon-musks-tesla-ai-day/
 
  * Item 3: Book: "A thousand brains" by Jeff Hawkins 
+   * Slides: https://www.slideshare.net/numenta/jeff-hawkins-human-brain-project-summit-keynote-location-location-location-a-framework-for-intelligence-and-cortical-computation
    * Proposal for neocortex learning algorithm: https://www.lesswrong.com/posts/FoJSa8mgLPT83g9e8/jeff-hawkins-on-neuromorphic-agi-within-20-years
    * Review of "A thousand brains": https://www.lesswrong.com/posts/ixZLTmFfnKRbaStA5/book-review-a-thousand-brains-by-jeff-hawkins
    * Podcast with Sam Harris (PhD in cognitive neuroscience) and Jeff Hawkins (discusses AI alignment problem at end)
