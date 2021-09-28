@@ -12,15 +12,17 @@
    * See meeting #52 notes for links related to this topic.
 
  * Item 2: Tesla AI day
+   * Short summary video:  https://youtu.be/ABbDB6xri8o 
    * Highlights: https://techcrunch.com/2021/08/19/top-five-highlights-of-elon-musks-tesla-ai-day/
+   * Full video: https://www.youtube.com/watch?v=j0z4FweCy4M
 
  * Item 3: Book: "A thousand brains" by Jeff Hawkins 
    * Slides: https://www.slideshare.net/numenta/jeff-hawkins-human-brain-project-summit-keynote-location-location-location-a-framework-for-intelligence-and-cortical-computation
+   * Short 12 minute video discussing AI alignment: https://www.youtube.com/watch?v=bO80GeDr1f8
    * Proposal for neocortex learning algorithm: https://www.lesswrong.com/posts/FoJSa8mgLPT83g9e8/jeff-hawkins-on-neuromorphic-agi-within-20-years
    * Review of "A thousand brains": https://www.lesswrong.com/posts/ixZLTmFfnKRbaStA5/book-review-a-thousand-brains-by-jeff-hawkins
    * Podcast with Sam Harris (PhD in cognitive neuroscience) and Jeff Hawkins (discusses AI alignment problem at end)
     * First 60 minutes (full discussion is behind a paywall on PodcastAddict): https://www.youtube.com/watch?v=KblYtFxgDEI
-    * 12 minute video discussing AI alignment: https://www.youtube.com/watch?v=bO80GeDr1f8
 
  * Future suggestions:
    * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
