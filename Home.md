@@ -7,16 +7,23 @@
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 1: AI regulation in the US
-   * Steve can provide short update on short talk with Lynne Parker in August.
+   * Steve can provide a short update on short talk with Lynne Parker in August.
      * AI industry impacts, symbolic reasoning, ongoing connection
    * See meeting #52 notes for links related to this topic.
 
- * Item 2: TBD
+ * Item 2: Tesla AI day
+   * Highlights: https://techcrunch.com/2021/08/19/top-five-highlights-of-elon-musks-tesla-ai-day/
 
- * Please share video viewing ideas for the future...
-   * Andy's book recommendation: "The Deep History of Ourselves" by Joseph LeDoux
-   * Talks about imaging systems: https://ee.stanford.edu/events/scien-talk
-   * How to train without backprop: https://beyondbackprop.github.io/
+ * Item 3: Book: "A thousand brains" by Jeff Hawkins 
+   * Proposal for neocortex learning algorithm: https://www.lesswrong.com/posts/FoJSa8mgLPT83g9e8/jeff-hawkins-on-neuromorphic-agi-within-20-years
+   * Review of "A thousand brains": https://www.lesswrong.com/posts/ixZLTmFfnKRbaStA5/book-review-a-thousand-brains-by-jeff-hawkins
+   * Podcast with Sam Harris (PhD in cognitive neuroscience) and Jeff Hawkins (discusses AI alignment problem at end)
+    * First 60 minutes (full discussion is behind a paywall on PodcastAddict): https://www.youtube.com/watch?v=KblYtFxgDEI
+    * 12 minute video discussing AI alignment: https://www.youtube.com/watch?v=bO80GeDr1f8
+
+ * Future suggestions:
+   * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
+   * Brain cells break their DNA to learn more quickly: https://www.quantamagazine.org/brain-cells-break-their-dna-to-learn-more-quickly-20210830/
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #52
 
