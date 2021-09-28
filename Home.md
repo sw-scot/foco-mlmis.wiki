@@ -9,6 +9,7 @@
  * Item 1: AI regulation in the US
    * Steve can provide a short update on short talk with Lynne Parker in August.
      * AI industry impacts, symbolic reasoning, ongoing connection
+   * Stay connected through: https://www.ai.gov/
    * See meeting #52 notes for links related to this topic.
 
  * Item 2: Tesla AI day
