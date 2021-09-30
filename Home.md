@@ -7,7 +7,7 @@
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 0: Sound setup
-   * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
+   * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
 
  * Item 1: Book: "A thousand brains" by Jeff Hawkins 
    * Slides: https://www.slideshare.net/numenta/jeff-hawkins-human-brain-project-summit-keynote-location-location-location-a-framework-for-intelligence-and-cortical-computation
