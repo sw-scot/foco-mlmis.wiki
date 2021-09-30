@@ -1,3 +1,23 @@
+# FOCO MLMI Symposium Meeting #54
+
+**Date:** October ??, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Book: "A thousand brains" by Jeff Hawkins 
+   * Slides: https://www.slideshare.net/numenta/jeff-hawkins-human-brain-project-summit-keynote-location-location-location-a-framework-for-intelligence-and-cortical-computation
+   * Short 12 minute video discussing AI alignment: https://www.youtube.com/watch?v=bO80GeDr1f8
+   * Proposal for neocortex learning algorithm: https://www.lesswrong.com/posts/FoJSa8mgLPT83g9e8/jeff-hawkins-on-neuromorphic-agi-within-20-years
+   * Review of "A thousand brains": https://www.lesswrong.com/posts/ixZLTmFfnKRbaStA5/book-review-a-thousand-brains-by-jeff-hawkins
+   * Podcast with Sam Harris (PhD in cognitive neuroscience) and Jeff Hawkins (discusses AI alignment problem at end)
+    * First 60 minutes (full discussion is behind a paywall on PodcastAddict): https://www.youtube.com/watch?v=KblYtFxgDEI
+
+ * Future suggestions:
+   * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
+   * Brain cells break their DNA to learn more quickly: https://www.quantamagazine.org/brain-cells-break-their-dna-to-learn-more-quickly-20210830/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #53
 
 **Date:** September 29th, 2021   5:30p - 7:00p (late discussion until 8PM)
