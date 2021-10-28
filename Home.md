@@ -1,3 +1,20 @@
+# FOCO MLMI Symposium Meeting #55
+
+**Date:** Send emails on November 12th...November 17th? or December 15th?, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 0: Sound setup
+   * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
+
+ * Item 1: Bogdan talk about synthetic humans for vision?
+
+ * Future suggestions:
+   * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
+   * Brain cells break their DNA to learn more quickly: https://www.quantamagazine.org/brain-cells-break-their-dna-to-learn-more-quickly-20210830/
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #54
 
 **Date:** October 27th, 2021   5:30p - 7:00p (late discussion until 8PM)
