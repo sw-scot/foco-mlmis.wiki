@@ -11,6 +11,9 @@
 
  * Item 1: Bogdan talk about synthetic humans for vision?
 
+ * Item 2: https://www.youtube.com/watch?v=ViPefqVtHEA
+           Great short film: A week with Rebecca
+
  * Future suggestions:
    * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
    * Brain cells break their DNA to learn more quickly: https://www.quantamagazine.org/brain-cells-break-their-dna-to-learn-more-quickly-20210830/
