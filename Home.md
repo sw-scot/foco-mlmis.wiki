@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #55
 
-**Date:** Send emails on November 12th...November 17th? or December 15th?, 2021   5:30p - 7:00p (late discussion until 8PM)
+**Date:** December 15th, 2021   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Skype meeting (refer to email)
 
@@ -11,8 +11,15 @@
 
  * Item 1: Bogdan talk about synthetic humans for vision?
 
- * Item 2: https://www.youtube.com/watch?v=ViPefqVtHEA
-           Great short film: A week with Rebecca
+ * Item 2: Discuss short film: A week with Rebecca:
+           * https://www.youtube.com/watch?v=ViPefqVtHEA
+           * Watch before meeting (at least watch first 5 and last 5 minutes)
+
+ * Item 3: DAC and AI (using AI for chip design and using chip design for AI)
+           * https://www.dac.com/Conference/2021-Keynote-Speakers
+
+ * Item 4: PhD life and discussion (Steve)
+           * I can share and discuss my PhD path as time allows.
 
  * Future suggestions:
    * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
