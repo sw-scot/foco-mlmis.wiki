@@ -11,9 +11,13 @@
 
  * Item 1: Bogdan talk about synthetic humans for vision?
 
- * Item 2: Pick one below
+ * Item 2: Superintelligence containment from email thread
+   * https://jair.org/index.php/jair/article/view/12202
+   * https://arxiv.org/abs/1607.00913
+
+ * Item 3: Quanta magazine
    * How complex is a single neuron? https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/
-   * Brain cells break their DNA to learn more quickly: https://www.quantamagazine.org/brain-cells-break-their-dna-to-learn-more-quickly-20210830/
+
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #55
 
