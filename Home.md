@@ -1,3 +1,19 @@
+# FOCO MLMI Symposium Meeting #57
+
+**Date:** February 16th, 2021   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 0: Sound setup
+   * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
+
+ * Item 1: Bogdan talk about synthetic humans for vision?
+
+ * Email threads
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #56
 
 **Date:** January 26th, 2021   5:30p - 7:00p (late discussion until 8PM)
