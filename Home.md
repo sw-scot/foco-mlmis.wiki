@@ -9,9 +9,14 @@
  * Item 0: Sound setup
    * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
 
- * Item 1: Bogdan talk about synthetic humans for vision?
+ * Item 1: Multi-model models from Google and Facebook
+   * Pathways by Google: https://blog.google/technology/ai/introducing-pathways-next-generation-ai-architecture/
+   * Data2vec from Facebook: https://ai.facebook.com/blog/the-first-high-performance-self-supervised-algorithm-that-works-for-speech-vision-and-text/
 
- * Email threads
+ * Item 2: Integrating rules into deep learning (deontology feeds virtue ethics?)
+   * DEEPCTRL by Google: https://www.marktechpost.com/2022/02/02/google-ai-researchers-propose-a-novel-training-method-called-deepctrl-that-integrates-rules-into-deep-learning/
+
+ * Item 3: Bogdan talk about synthetic humans for vision?
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #56
