@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #57
 
-**Date:** February 16th, 2021   5:30p - 7:00p (late discussion until 8PM)
+**Date:** March 2nd, 2021   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Skype meeting (refer to email)
 
@@ -16,7 +16,10 @@
  * Item 2: Integrating rules into deep learning (deontology feeds virtue ethics?)
    * DEEPCTRL by Google: https://www.marktechpost.com/2022/02/02/google-ai-researchers-propose-a-novel-training-method-called-deepctrl-that-integrates-rules-into-deep-learning/
 
- * Item 3: Bogdan talk about synthetic humans for vision?
+ * Item 3: Neural mapping between words and images.
+   * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
+
+ * Future item: Bogdan talk about synthetic humans for vision?
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #56
