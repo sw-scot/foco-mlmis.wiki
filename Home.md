@@ -9,7 +9,11 @@
  * Item 0: Sound setup
    * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
 
- * Item 1: Neural mapping between words and images.
+ * Item 1: Leela intro and related AI Ethics topics
+   * A nice overview of Leela's current offering is given by CEO Cyrus Shaoul at: https://leela.ai/2022/04/04/leela-ai-ceo-speaks-at-mit-manufacturing-conference/
+   * AI Ethics topics related to machine learning, AI, and video data.
+
+ * Item 2: Neural mapping between words and images.
    * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
 
  * Future item: Bogdan talk about synthetic humans for vision?
