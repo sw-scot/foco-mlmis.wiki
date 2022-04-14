@@ -1,10 +1,31 @@
+# FOCO MLMI Symposium Meeting #59
+
+**Date:** May 4th or June 1st, 2022   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (refer to email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 0: Sound setup
+   * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
+
+ * Item 1: Creating and using 3D models for robotic action training
+   * How can we build usable 3D environments for R&D of robotic interactions with the world?
+   * How did Hololens handle interacting with real 3D world?
+
+ * Item 2: Neural mapping between words and images.
+   * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
+
+ * Future item: Bogdan talk about synthetic humans for vision?
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #58
 
 **Date:** April 13th, 2022   5:30p - 7:00p (late discussion until 8PM)
 
 **Location:** Skype meeting (refer to email)
 
- * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+ * 5:30-5:40: Socializing, comee to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 0: Sound setup
    * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
@@ -17,6 +38,8 @@
    * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
 
  * Future item: Bogdan talk about synthetic humans for vision?
+   * How can we build usable 3D environments for R&D of robotic interactions with the world?
+   * How did Hololens handle interacting with real 3D world?
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #57
