@@ -1,22 +1,45 @@
 # FOCO MLMI Symposium Meeting #59
 
-**Date:** May 4th or June 1st, 2022   5:30p - 7:00p (late discussion until 8PM)
+**Date:** September 28th, 2022   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Skype meeting (refer to email)
+**Location:** Refer to email
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 0: Sound setup
    * For outdoor TV, set sound to Sansui TV, test with youtube in Chrome. If it doesn't work, use native mode for YouTube on TV (use the button on the remote) to get TV to play a youtube video. Then switch back to HDMI from computer. This seemed to set up the sound connection well.
 
- * Item 1: Creating and using 3D models for robotic action training
-   * How can we build usable 3D environments for R&D of robotic interactions with the world?
-   * How did Hololens handle interacting with real 3D world?
+ * Item 1: Large Language Models (GPT3, LaMDA, BlenderBot)
+   * Technical overview of large language models
+     * Attention is all you need: https://arxiv.org/pdf/1706.03762.pdf
+     * Scaling laws for neural language models: https://arxiv.org/pdf/2001.08361v1.pdf
+   * OpenAI's GPT-3 detailed overview:
+     * https://towardsdatascience.com/gpt-3-a-complete-overview-190232eb25fd
+   * Google's LaMDA chatbot, testing methodology, and AI sentience
+     * https://slate.com/technology/2022/06/google-ai-sentience-lamda.html
+   * Brief comparison of Meta's BlenderBot 3 compared to GPT-3
+     * https://www.analyticsinsight.net/gpt-3-vs-blenderbot-3-why-metas-ai-chatbot-is-a-shame/
+   * Chinchilla (fewer parameters than GPT-3, but larger training dataset and better results)
+     * Training Compute-Optimal Large Language Models https://arxiv.org/pdf/2203.15556.pdf
 
- * Item 2: Neural mapping between words and images.
-   * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
+ * Item 2: Yann LeCun's new architectural ideas for AI with reasoning abilities:
+   * https://www.technologyreview.com/2022/06/24/1054817/yann-lecun-bold-new-vision-future-ai-deep-learning-meta/   
 
- * Future item: Bogdan talk about synthetic humans for vision?
+ * Item 3: International Workshop on Self-Supervised Learning
+   * A small workshop hosted in Iceland with multiple groups presenting symbolic and neuro-symbolic approaches to AGI, including my presentations for Leela.
+   * http://cadia.ru.is/events/IWSSL22/program.html
+
+ * Future items:
+   * Creating and using 3D models for robotic action training
+     * How can we build usable 3D environments for R&D of robotic interactions with the world?
+     * How did Hololens handle interacting with real 3D world?
+   * Neural mapping between words and images.
+     * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
+   * Bogdan talk about synthetic humans for vision?
+   * pros and cons of EU AI regulation - 
+     * https://techcrunch.com/2022/09/06/the-eus-ai-act-could-have-a-chilling-effect-on-open-source-efforts-experts-warn/
+   * A new (subtitled) TV show (supposed to take place later this decade) on AI being utilized to govern an autonomous city.  Show is called Teen Regime.  You can see the first 4 episodes and show synopsis online (https://www3.nhk.or.jp/nhkworld/en/teenregime/).  It is being broadcast weekly on NHK World-Japan (12.4 broadcast Denver, a PBS substation KBDIDT4)
+
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #58
