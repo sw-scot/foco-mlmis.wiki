@@ -13,6 +13,7 @@
    * Technical overview of large language models
      * Attention is all you need: https://arxiv.org/pdf/1706.03762.pdf
      * Scaling laws for neural language models: https://arxiv.org/pdf/2001.08361v1.pdf
+     * Good detailed explanation of transformer models: https://towardsdatascience.com/transformers-explained-visually-part-2-how-it-works-step-by-step-b49fa4a64f34
    * OpenAI's GPT-3 detailed overview:
      * https://towardsdatascience.com/gpt-3-a-complete-overview-190232eb25fd
    * Google's LaMDA chatbot, testing methodology, and AI sentience
