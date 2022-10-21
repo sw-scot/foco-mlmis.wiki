@@ -11,10 +11,10 @@
    * Constructivism: https://www.slideserve.com/rigg/constructivism especially slides 10 and 16
  
  * Item 2: Statement of ethics
+   * Boston Dynamics Ethical principles: https://www.bostondynamics.com/ethics
 
- * Item 3: International Workshop on Self-Supervised Learning
-   * A small workshop hosted in Iceland with multiple groups presenting symbolic and neuro-symbolic approaches to AGI, including my presentations for Leela.
-   * http://cadia.ru.is/events/IWSSL22/program.html
+ * Item 3: Vision transformers
+   * Recent summary: https://medium.com/machine-intelligence-and-deep-learning-lab/vivit-a-video-vision-transformer-5391ba295085#:~:text=The%20Vision%20Transformer%2C%20or%20ViT%2C%20is%20a%20model,vectors%20is%20fed%20to%20a%20standard%20Transformer%20encoder.
 
  * Future items:
    * Creating and using 3D models for robotic action training
