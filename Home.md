@@ -11,6 +11,7 @@
    * Constructivism: https://www.slideserve.com/rigg/constructivism especially slides 10 and 16
  
  * Item 2: Statement of ethics
+   * White House voluntary AI rules: https://techcrunch.com/2022/10/04/white-house-proposes-voluntary-safety-and-transparency-rules-around-ai/
    * Boston Dynamics Ethical principles: https://www.bostondynamics.com/ethics
 
  * Item 3: Vision transformers
