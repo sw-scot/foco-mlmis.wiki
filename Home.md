@@ -2,7 +2,7 @@
 
 **Date:** October 26th, 2022   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** AMD: 2950 E Harmony Rd Ste 300, Fort Collins. Arrive by 5:35PM at building entrance for group admittance; call Steve (970)581-5933 for late entry. Pizza provided for dinner.
+**Location:** AMD: 2950 E Harmony Rd Ste 300, Fort Collins. Arrive by 5:35PM at building entrance for group admittance; call Steve (970)581-5933 for late entry. Himalayan Bistro provided for dinner.
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
