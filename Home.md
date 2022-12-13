@@ -1,3 +1,34 @@
+# FOCO MLMI Symposium Meeting #61
+
+**Date:** December 14th, 2022   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1:  Scott Aaronson Talks AI Safety (please watch video or read blog before FC-MLMI meeting)
+   * https://www.youtube.com/watch?v=fc-cHk9yFpg
+   * He also has a blog entry on the talk he gave https://scottaaronson.blog/?p=6823
+   * The talk was put on by "Effective Altruism" group at UT Austin.
+
+ * Item 2: Stable Diffusion and similar technology (text-to-image)
+   * Free access: https://huggingface.co/spaces/stabilityai/stable-diffusion
+ * Item 3: Effective Altruism
+   * FAQ: https://www.effectivealtruism.org/articles/introduction-to-effective-altruism#faq
+
+ * Future items:
+   * Creating and using 3D models for robotic action training
+     * How can we build usable 3D environments for R&D of robotic interactions with the world?
+     * How did Hololens handle interacting with real 3D world?
+   * Neural mapping between words and images.
+     * https://www.quantamagazine.org/new-map-of-meaning-in-the-brain-changes-ideas-about-memory-20220208/
+   * Bogdan talk about synthetic humans for vision?
+   * pros and cons of EU AI regulation - 
+     * https://techcrunch.com/2022/09/06/the-eus-ai-act-could-have-a-chilling-effect-on-open-source-efforts-experts-warn/
+   * A new (subtitled) TV show (supposed to take place later this decade) on AI being utilized to govern an autonomous city.  Show is called Teen Regime.  You can see the first 4 episodes and show synopsis online (https://www3.nhk.or.jp/nhkworld/en/teenregime/).  It is being broadcast weekly on NHK World-Japan (12.4 broadcast Denver, a PBS substation KBDIDT4)
+
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #60
 
 **Date:** October 26th, 2022   5:30p - 7:00p (late discussion until 8PM)
