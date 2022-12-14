@@ -13,6 +13,9 @@
 
  * Item 2: Stable Diffusion and similar technology (text-to-image)
    * Free access: https://huggingface.co/spaces/stabilityai/stable-diffusion
+   * Research paper: https://ommer-lab.com/research/latent-diffusion-models/
+   * Artistic styles: https://www.urania.ai/top-sd-artists
+
  * Item 3: Effective Altruism
    * FAQ: https://www.effectivealtruism.org/articles/introduction-to-effective-altruism#faq
 
