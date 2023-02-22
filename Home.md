@@ -1,3 +1,26 @@
+# FOCO MLMI Symposium Meeting #62
+
+**Date:** February 22nd, 2023   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1:  The Chatbot wars: ChatGPT (OpenAI/Microsoft), OPT, SPHERE (Meta), LAMDA (Google), Bloom.  
+   * Underlying technology, strengths and weaknesses, commercialization plans, media coverage, impact on stock price.  Specifically, Microsoft stock seems to be rallying on their investment in ChatGPT. What applications (if any) are these technologies currently “ready for prime time” ? And if not, how far off are they?  What are y’alls assessment of the hype-to-today’s-value ratio ?
+   * Look at the 'Methods' section of the ChatGPT page here: https://openai.com/blog/chatgpt/
+     * Which may lead one to want to learn about PPO: https://towardsdatascience.com/proximal-policy-optimization-ppo-explained-abed1952457b
+   * Collaborating with language models for embodied reasoning: https://arxiv.org/abs/2302.00763
+   * Forbes article about partisan poems: https://www.forbes.com/sites/ariannajohnson/2023/02/03/is-chatgpt-partisan-poems-about-trump-and-biden-raise-questions-about-the-ai-bots-bias-heres-what-experts-think/?sh=72f40e401371
+   * 14 minute mid-level description of how ChatGPT is trained: https://youtu.be/VPRSBzXzavo 
+   * 32 minute overview of the AI alignment problem by Paul Christiano (led alignment of ChatGPT): https://youtu.be/-vsYtevJ2bc
+
+ * Item 2: MIT’s Lechner/Hasani flexible neural network
+   * https://www.quantamagazine.org/researchers-discover-a-more-flexible-approach-to-machine-learning-20230207/
+
+ * Future items:
+   * Large list in notes for meeting #61
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #61
 
 **Date:** December 14th, 2022   5:30p - 7:00p (late discussion until 8PM)
@@ -29,7 +52,6 @@
    * pros and cons of EU AI regulation - 
      * https://techcrunch.com/2022/09/06/the-eus-ai-act-could-have-a-chilling-effect-on-open-source-efforts-experts-warn/
    * A new (subtitled) TV show (supposed to take place later this decade) on AI being utilized to govern an autonomous city.  Show is called Teen Regime.  You can see the first 4 episodes and show synopsis online (https://www3.nhk.or.jp/nhkworld/en/teenregime/).  It is being broadcast weekly on NHK World-Japan (12.4 broadcast Denver, a PBS substation KBDIDT4)
-
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #60
