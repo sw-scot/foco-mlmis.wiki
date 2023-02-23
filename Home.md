@@ -1,3 +1,16 @@
+# FOCO MLMI Symposium Meeting #63
+
+**Date:** March 29th, 2023   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: See email...
+
+ * Item 2:
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #62
 
 **Date:** February 22nd, 2023   5:30p - 7:00p (late discussion until 8PM)
