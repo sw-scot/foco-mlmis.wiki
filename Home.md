@@ -20,6 +20,7 @@
    * Federated learning
      * Learn local specifics (local map of house, preferred communication styles, etc)
    * Learning from few examples
+   * Autonomous robots likely push many of the items above?
 
  * Item 4: Longtermism: Ethical considerations towards future humans
    * https://en.wikipedia.org/wiki/Longtermism#:~:text=Longtermism%20is%20an%20ethical%20stance,reduce%20existential%20risks%20to%20humanity
