@@ -6,9 +6,26 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: See email...
+ * Item 1: GPT-4: image and text input to text output
+   * Technical paper: https://cdn.openai.com/papers/gpt-4.pdf
+     * Table 1 shows test scores by GPT-4 compared to prior systems
 
- * Item 2:
+ * Item 2: MSFT stock price relative to AI
+
+ * Item 3: GPT-4 weaknesses and next steps towards AGI
+   * Constructivism
+     * Creating world model including expectations
+     * Planning actions
+     * Self-evaluation of weaknesses
+   * Federated learning
+     * Learn local specifics (local map of house, preferred communication styles, etc)
+   * Learning from few examples
+
+ * Item 4: Longtermism: Ethical considerations towards future humans
+   * https://en.wikipedia.org/wiki/Longtermism#:~:text=Longtermism%20is%20an%20ethical%20stance,reduce%20existential%20risks%20to%20humanity
+
+ * Item 5: Emergent abilities from large AI models
+   * https://www.quantamagazine.org/the-unpredictable-abilities-emerging-from-large-ai-models-20230316/
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #62
