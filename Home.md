@@ -1,3 +1,13 @@
+------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #64
+
+**Date:** May 17th, 2023   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Steve K's house and Skype meeting (see email) 
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #63
 
 **Date:** March 29th, 2023   5:30p - 7:00p (late discussion until 8PM)
