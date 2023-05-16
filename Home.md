@@ -7,6 +7,23 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
+ * Item 1: Stanford Report on the state of AI
+   * Report summary: https://techcrunch.com/2023/04/04/the-takeaways-from-stanfords-386-page-report-on-the-state-of-ai/
+   * Stanford charts on the state of AI: https://hai.stanford.edu/news/2023-state-ai-14-charts
+
+ * Item 2: Max Tegmark on Lex Fridman: The Case for Halting AI Development
+   * Link: https://www.youtube.com/watch?v=VcVfceTsD0A&ab_channel=LexFridman
+
+ * Item 3: Geoffrey Hinton leaves Google to warn society
+   * Link: https://www.cnbc.com/amp/2023/05/01/godfather-of-ai-leaves-google-after-a-decade-to-warn-of-dangers.html
+
+ * Item 4: New technology worries
+   * BigThink article discussing printing press similarities to AI and public response: https://bigthink.com/the-past/printing-press-ai/?mibextid=Zxz2cZ
+   * Humans Need Not Apply: https://www.youtube.com/watch?v=7Pq-S557XQU
+
+ * Item 5: What is ChatGPT not good at?
+   * 'Not': https://www.quantamagazine.org/ai-like-chatgpt-are-no-good-at-not-20230512/
+
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #63
 
