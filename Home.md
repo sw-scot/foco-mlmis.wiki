@@ -1,4 +1,17 @@
 ------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #65
+
+**Date:** June 28th, 2023   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Advantest and Skype meeting (see email) 
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: Guest speaker
+
+ * Item 2: CSAIL conference overview
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #64
 
 **Date:** May 17th, 2023   5:30p - 7:00p (late discussion until 8PM)
