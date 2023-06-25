@@ -7,9 +7,11 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: Guest speaker
+ * Item 1: Simar Cheema - AMD Design Engineer
+   * "Limitation of AGI Compute and AI Proof Jobs" - A Hardware Engineer's discussion of the compute bottlenecks on AI Models and Learning derived from the hardware architecture they are run on
 
- * Item 2: CSAIL conference overview
+ * Item 2: CSAIL conference overview by Steve
+   * https://drive.google.com/file/d/1SKUpZfqo-1vIMRYt4iWWXPCSqy_7l1Ie/view
 
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #64
