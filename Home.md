@@ -1,4 +1,31 @@
 ------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #66
+
+**Date:** August 16th, 2023   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Advantest, AMD, or maybe Steve's house - stay tuned
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: CSAIL conference overview by Steve
+   * https://drive.google.com/file/d/1SKUpZfqo-1vIMRYt4iWWXPCSqy_7l1Ie/view
+   * Startup session, visual computing, generative AI
+
+* Item 2: Generative Video
+  -
+  - https://www.synthesia.io/
+
+* Item 3: OpenAI recent focus on alignment
+  - Citing the possibility of superintelligence this decade: https://openai.com/blog/introducing-superalignment
+  - Recent Geoffrey Hinton interview has similar themes (perhaps start at minute 28 to skip background): https://www.youtube.com/watch?v=-9cW4Gcn5WY
+  - Alignment forum discussion: https://www.alignmentforum.org/posts/Hna4aoMwr6Qx9rHBs/linkpost-introducing-superalignment?commentId=g2YAcPCr7jvAbAY6o
+  - Evil AI (intentionally misaligned)
+
+ * Item 4: GPT-4 uses and limitations
+   * Does it have emergent properties? https://arxiv.org/pdf/2304.15004.pdf
+   * Doctors using it to talk to patients: https://www.nytimes.com/2023/06/12/health/doctors-chatgpt-artificial-intelligence.html?unlocked_article_code=suiII5K_B8LszdBdeM0Q2Trjx3M8SVqIi02YWTpmDYR-Ig1qYBTFmAZql0u1CRciCnHUz2tYxu0-3dLSUEl0ynqv1BZ7CQpL4v2dm5yn_FvOIykjtlJqyliMx7w8MZZBPipWcugnmMcOgqSBO45S_ARWGbCv3p7l4hJw_YocrsLYT9MMLUMxgc1usbOOJF-MaKhjvlWkLRfZnaZ8oM0qcR_8kljieYy5gOPfZ1ZiunkDif5Uo7xMkJQp_029VUlbGX-keONEqfS4qbJsjuJl_dgcBnUxuV6AN7qUt-BKSYO3CL3YQVXDljNavuor_kuBUEvzBH2vipGlAQXHIb4Wjz8lIxLL9HLir-qEjpW79eE&smid=url-share
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #65
 
 **Date:** June 28th, 2023   5:30p - 7:00p (late discussion until 8PM)
