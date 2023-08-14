@@ -3,7 +3,7 @@
 
 **Date:** August 16th, 2023   5:30p - 7:00p (late discussion until 8PM)
 
-**Location:** Advantest, AMD, or maybe Steve's house - stay tuned.
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
