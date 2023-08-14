@@ -12,14 +12,13 @@
    * Startup session, visual computing, generative AI
 
  * Item 2: Generative Video
-  -
-  - https://www.synthesia.io/
+   * https://www.synthesia.io/
 
  * Item 3: OpenAI recent focus on alignment
-  - Citing the possibility of superintelligence this decade: https://openai.com/blog/introducing-superalignment
-  - Recent Geoffrey Hinton interview has similar themes (perhaps start at minute 28 to skip background): https://www.youtube.com/watch?v=-9cW4Gcn5WY
-  - Alignment forum discussion: https://www.alignmentforum.org/posts/Hna4aoMwr6Qx9rHBs/linkpost-introducing-superalignment?commentId=g2YAcPCr7jvAbAY6o
-  - Evil AI (intentionally misaligned)
+   * Citing the possibility of superintelligence this decade: https://openai.com/blog/introducing-superalignment
+   * Recent Geoffrey Hinton interview has similar themes (perhaps start at minute 28 to skip background): https://www.youtube.com/watch?v=-9cW4Gcn5WY
+   * Alignment forum discussion: https://www.alignmentforum.org/posts/Hna4aoMwr6Qx9rHBs/linkpost-introducing-superalignment?commentId=g2YAcPCr7jvAbAY6o
+   * Evil AI (intentionally misaligned)
 
  * Item 4: GPT-4 uses and limitations
    * Does it have emergent properties? https://arxiv.org/pdf/2304.15004.pdf
