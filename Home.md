@@ -1,4 +1,36 @@
 ------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #67
+
+**Date:** October 25th, 2023   5:30p - 7:00p (late discussion until 8PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: John can summarize his security signal work with commentary on relation to AI.
+   * The future of IoT device security and privacy labels: https://youtu.be/tcynAT1lb6A?si=CX6JS68JmWcvC20a
+ * Item 2: Morgan to present slides on AIXI
+   * AIXI: a theoretical mathematical formalism for artificial general intelligence. https://en.wikipedia.org/wiki/AIXI
+ * Item 3: Governmental AI regulation overview update by Steve
+   * Summary of US state laws: https://epic.org/the-state-of-state-ai-laws-2023/
+   * The economy vs safety: AI is predicted to be a big stimulator of the economy over the next several years. Will this discourage the federal government incentive to regulate. I.e., the government will proceed slowly with regulation so as to not throttle the expected growth to the economy?
+Social Media as a test (er…basket) case. Can we learn anything from lack of regulation of social media? Social media has turned in to a tool that is used for harassment, libel, fraud, political lies and manipulation, and more, yet regulation and enforcement are almost non-existent. Will future negative uses of AI also be allowed to go unfettered?
+   * Training data. One of the worst things government could do for the growth of AI would be to regulate what is allowed for training data. For example, add provisions to copyright law and patent law that restrict what sites can do with content skimmed from the internet. Small examples in an adjacent space are recent Canada and Australian laws on reposting news articles on social media. I don’t see how regulations on skimming could go much further without shutting down search engines, and the question of search engines crawling the web has already been addressed in favor of search engines. Applying human laws to AI would seem to prevent this type of regulation: humans can listen to all kinds of music and write whatever music they want, as long as their composition doesn’t infringe a copyright. Seems like the same logic would apply to AI: let it train on anything, and nobody gets in trouble as long as the AI doesn’t produce work that infringes copyright. I wonder how Bard and ChatGPT avoid copyright violation today when generating content….or do they?
+   * General vs application specific. AI is a broad area – as broad as language and thinking. Is it even possible to come up with general rules, or will all rules be application specific:
+   * Rules on AI used for autonomous vehicles
+   * Rules on AI used for social media
+   * Rules on AI used for medicine
+   * Rules on AI used for financial trading
+   * Rules on AI used for weapons – both local police and military
+   * Rules on AI for privacy.  A big one. AI will likely be able to identify people based on the way they walk, talk, breathe, write, or drive. Forget about faces and fingerprints – not necessary. Further, AI will likely be able to predict our behaviors, including how we will respond to advertisements, political messages, entertainment, the way news is presented, etc. Given the potential for hyper-manipulation, does AI take away some of our free will ?
+   * Definition of AI: How do you even define AI ?
+ * Item 4: (Potentially won't get to this): Wired magazine article general discussion, as sent by Andy
+   * History of OpenAI
+   * Using AI to decode animal language
+   * Using AI to write literature
+   * Using AI to play the game of Diplomacy.
+
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #66
 
 **Date:** August 16th, 2023   5:30p - 7:00p (late discussion until 8PM)
