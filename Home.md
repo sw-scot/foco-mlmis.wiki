@@ -1,4 +1,18 @@
 ------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #68
+
+**Date:** November 29th, 2023   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1: 
+   * OpenAI superalignment?  
+   * Geoffrey Hinton dual learning talk?
+   * Yousha Bengio and Hinton pushing for 1/3 R&D expense going to alignment research?
+   * AIXI followup with finite Turing machines 
+------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #67
 
 **Date:** October 25th, 2023   5:30p - 7:00p (late discussion until 8PM)
