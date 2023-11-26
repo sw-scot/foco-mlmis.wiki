@@ -10,14 +10,17 @@
  * Item 1: NIST USAISI Workshop: Collaboration to Enable Safe and Trustworthy AI
    * https://www.nist.gov/news-events/events/2023/11/usaisi-workshop-collaboration-enable-safe-and-trustworthy-ai
 
- * Item 2: Written 
+ * Item 2: Written comments to OMB memo on AI in government due 12-5-2023
    * Request for comments: https://www.federalregister.gov/documents/2023/11/03/2023-24269/request-for-comments-on-advancing-governance-innovation-and-risk-management-for-agency-use-of
-   * 
- * Item 3: 
-   * OpenAI superalignment?  
-   * Geoffrey Hinton dual learning talk?
-   * Yousha Bengio and Hinton pushing for 1/3 R&D expense going to alignment research?
-   * AIXI followup with finite Turing machines 
+   * Memo itself: https://ai.gov/wp-content/uploads/2023/11/AI-in-Government-Memo-Public-Comment.pdf
+   * Future of Life Open Letter: https://futureoflife.org/open-letter/pause-giant-ai-experiments/
+   * Refer to email to see response to 2019 request for comment.
+
+ * Item 3: Wow! OpenAI
+   * July OpenAI page about aligning superintelligence by creating an artificially intelligent alignment researcher: https://openai.com/blog/introducing-superalignment
+   * Sam Altman fired, joins Microsoft, returns to OpenAI: https://www.bbc.com/news/business-67494165
+   * Q* algorithmic advance of some kind: https://www.reuters.com/technology/sam-altmans-ouster-openai-was-precipitated-by-letter-board-about-ai-breakthrough-2023-11-22/#:~:text=The%20maker%20of,smarter%20than%20humans
+
 ------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #67
 
