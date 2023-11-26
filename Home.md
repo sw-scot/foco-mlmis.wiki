@@ -7,7 +7,13 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1: 
+ * Item 1: NIST USAISI Workshop: Collaboration to Enable Safe and Trustworthy AI
+   * https://www.nist.gov/news-events/events/2023/11/usaisi-workshop-collaboration-enable-safe-and-trustworthy-ai
+
+ * Item 2: Written 
+   * Request for comments: https://www.federalregister.gov/documents/2023/11/03/2023-24269/request-for-comments-on-advancing-governance-innovation-and-risk-management-for-agency-use-of
+   * 
+ * Item 3: 
    * OpenAI superalignment?  
    * Geoffrey Hinton dual learning talk?
    * Yousha Bengio and Hinton pushing for 1/3 R&D expense going to alignment research?
