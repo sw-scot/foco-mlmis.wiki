@@ -1,4 +1,26 @@
 ------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #69
+
+**Date:** February 7th, 2024   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 Boston Dynamics AI Institute visit by Steve:
+    * https://theaiinstitute.com/
+    * https://theaiinstitute.com/research
+    * https://www.linkedin.com/feed/update/urn:li:activity:7153450601610203136/
+
+ * Item 2 ARC and their spinoff of METR
+    * Alignment Research Center and Model Evaluation and Threat Research
+       * https://metr.org/blog/2023-09-19-spin-out-announcement/
+       * Slides from Wisconsin AI Safety talk by Thomas Broadley
+
+ * Item 3 MIRI Logical Induction paper slides by Morgan
+    * Original paper (long): https://intelligence.org/files/LogicalInduction.pdf
+
+------------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #68
 
 **Date:** November 29th, 2023   5:30p - 8:00p (late discussion until 9PM)
@@ -20,8 +42,7 @@
    * July OpenAI page about aligning superintelligence by creating an artificially intelligent alignment researcher: https://openai.com/blog/introducing-superalignment
    * Sam Altman fired, joins Microsoft, returns to OpenAI: https://www.bbc.com/news/business-67494165
    * Q* algorithmic advance of some kind: https://www.reuters.com/technology/sam-altmans-ouster-openai-was-precipitated-by-letter-board-about-ai-breakthrough-2023-11-22/#:~:text=The%20maker%20of,smarter%20than%20humans
-
-------------------------------------------------------------------------------------------------------
+------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #67
 
 **Date:** October 25th, 2023   5:30p - 7:00p (late discussion until 8PM)
