@@ -16,6 +16,7 @@
     * Alignment Research Center and Model Evaluation and Threat Research
        * https://metr.org/blog/2023-09-19-spin-out-announcement/
        * Slides from Wisconsin AI Safety talk by Thomas Broadley
+         https://docs.google.com/presentation/d/17UUIOzNguvyza5yn6xPosTNOg3o2xfHzcE7msUx1Arg/edit#slide=id.g29bdd843ab4_0_0
 
  * Item 3 MIRI Logical Induction paper slides by Morgan
     * Original paper (long): https://intelligence.org/files/LogicalInduction.pdf
