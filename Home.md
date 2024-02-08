@@ -1,4 +1,20 @@
-------------------------------------------------------------------------------------------------------
+# FOCO MLMI Symposium Meeting #70
+
+**Date:** February 28th, 2024   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 Diffusion policy
+    * Overview of Q-learning and reinforcement learning: https://blog.floydhub.com/an-introduction-to-q-learning-reinforcement-learning/
+    * Original(?) paper on Diffusion policy: https://ar5iv.labs.arxiv.org/html/2303.04137
+
+ * Item 2 AI prefers violence in war games
+    * New Scientist overview: https://www.newscientist.com/article/2415488-ai-chatbots-tend-to-choose-violence-and-nuclear-strikes-in-wargames/
+    * Research paper: https://arxiv.org/abs/2401.03408
+
+------------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #69
 
 **Date:** February 7th, 2024   5:30p - 8:00p (late discussion until 9PM)
