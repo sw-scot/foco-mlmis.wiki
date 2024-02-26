@@ -8,6 +8,7 @@
 
  * Item 1 Diffusion policy
     * Overview of Q-learning and reinforcement learning: https://blog.floydhub.com/an-introduction-to-q-learning-reinforcement-learning/
+    * Steve will go over some of these more technical slides: https://rail.eecs.berkeley.edu/deeprlcourse/deeprlcourse/static/slides/lec-4.pdf
     * Original(?) paper on Diffusion policy: https://ar5iv.labs.arxiv.org/html/2303.04137
 
  * Item 2 AI prefers violence in war games
