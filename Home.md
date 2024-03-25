@@ -7,6 +7,23 @@
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 1 GTC review by Steve
+   * Here’s a brief summary of the talks I attended today:
+     * 9AM: The future of Extended Reality and Generative AI
+       * This discussed using AI to create 3D models and edit them easily with natural language prompts.
+     * 10AM: Intellectual Property Challenges in the Age of Generative AI
+       * Discussion with Kathi Vidal, Under Secretary of Commerce. Her focus is on having quality IP get patented without hindering innovation. She mentioned that NIST USAISIC will be helping to propose approaches for handling copyright data with respect to synthetic data.
+     * 11AM: Transforming AI
+       * Huge event moderated by Jensen Huang, CEO of Nvidia. The 7 co-authors of the original “Attention is all you need” paper had a lively on-stage discussion about transformer models and what may come next. I think it was Lukasz Kaiser who noted that getting an AI to reason well should also help reduce the amount of training data needed.
+     * 1PM: Taking Generative AI and Vision AI to Production at the Edge
+       * This was a 2 hour workshop. We all had a laptop connected to a Jetson at our seats and I worked through the steps to start up the Jupyter notebook and set up a docker container on the Jetson system. But I left after about 40 minutes as I wanted to attend other talks.
+     * 2PM: Harnessing Generative AI and Large Language Model with Vision AI Agents
+       * This was really cool; they showed how to fine-tune video activity recognition models for a given application. Apparently many such models process 8 to 100 frames of data as a chunk to identify activities.
+     * 3PM: Advancing the Energy Transition with AI-Powered Innovation
+       * This was a discussion between Marc Spieler from Nvidia (Sr Mng Director of Energy) and Detlef Hohl (Chief Scientist at Shell) about using AI to reduce carbon emissions in various ways. Using AI to help predict and plan CCS (carbon capture and sequestration) was discussed, improving wind turbines, reducing need to oversupply grid, etc. were discussed.
+     * 4PM: Generative AI in the Public Sector: The DOD’s Strategic Plan
+       * 3 folks from the US military were in the panel along with Alex Neefus from Nvidia. They discussed how to use AI and their current internal expectation that any team or individual who uses AI to complete a task is still fully responsible for the outcome (i.e., safety and erroneous AI outputs are expected to be handled by the AI user). There was discussion of various test and quality metrics regarding AI deliveries into the military and I talked a bit with Cheryl Ingstad (Deputy Director - Defense Innovation Unit) about the NIST USAISIC and she’d like to connect on that topic.
+     * 5PM and on - I went to the exhibit floor and checked stuff out
+       * Autonomous bus; quest 3 VR (see-through color for AR); Kathy Carlson at HPE; Quantum computing algorithms and modeling; RAG (Retrieval Augmented Generation) was big; voice-to-video medical assistant; etc.
 
  * Item 2 AI safety consortium topics
 
