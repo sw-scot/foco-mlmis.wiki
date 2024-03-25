@@ -7,7 +7,7 @@
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
  * Item 1 GTC review by Steve
-   * Here’s a brief summary of the talks I attended today:
+   * Here’s a brief summary of the talks I attended Wednesday:
      * 9AM: The future of Extended Reality and Generative AI
        * This discussed using AI to create 3D models and edit them easily with natural language prompts.
      * 10AM: Intellectual Property Challenges in the Age of Generative AI
