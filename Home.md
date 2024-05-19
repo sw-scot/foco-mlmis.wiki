@@ -1,3 +1,23 @@
+# FOCO MLMI Symposium Meeting #72
+
+**Date:** May 22nd, 2024   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 GPT-4o
+   * 4-minute video of use case: https://youtu.be/RI-BxtCx32s
+   * Chatbot arena: https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard
+
+ * Item 2 AI safety consortium topics
+   * 4 NIST documents are open for comments by the public: https://airc.nist.gov/AI_RMF_Knowledge_Base/Technical_And_Policy_Documents
+   * Track discussion in CSU AI Safety Wiki: https://github.com/SteveKommrusch/CSU_AISafetySecurity
+
+ * Item 3 MIRI's new direction
+   * Blog posts with some interesting recent summaries: https://intelligence.org/blog/
+
+------------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #71
 
 **Date:** April 3rd, 2024   5:30p - 8:00p (late discussion until 9PM)
