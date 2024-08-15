@@ -1,3 +1,26 @@
+# FOCO MLMI Symposium Meeting #73
+
+**Date:** August 21st, 2024   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 AI safety news
+   * Constitutional AI (Anthropic)
+   * Good guys with AI stopping bad guys with AI (theme from Meta)
+
+ * Item 2 Multi-AI systems
+   * Husky https://arxiv.org/abs/2406.06469
+   * 
+
+ * Item 3 Steve's travels and talks
+   * Met with MIRI folks 1-on-1
+   * Yann Lecun
+   * Georgetown University
+   * NIST workgroup lead
+
+------------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #72
 
 **Date:** May 22nd, 2024   5:30p - 8:00p (late discussion until 9PM)
@@ -18,6 +41,7 @@
    * Blog posts with some interesting recent summaries: https://intelligence.org/blog/
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
+
 # FOCO MLMI Symposium Meeting #71
 
 **Date:** April 3rd, 2024   5:30p - 8:00p (late discussion until 9PM)
