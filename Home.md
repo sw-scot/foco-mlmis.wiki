@@ -1,6 +1,6 @@
 # FOCO MLMI Symposium Meeting #73
 
-**Date:** August 21st, 2024   5:30p - 8:00p (late discussion until 9PM)
+**Date:** August 28st, 2024   5:30p - 8:00p (late discussion until 9PM)
 
 **Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
 
