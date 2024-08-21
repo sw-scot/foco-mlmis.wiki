@@ -6,19 +6,29 @@
 
  * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
 
- * Item 1 AI safety news
-   * Constitutional AI (Anthropic)
-   * Good guys with AI stopping bad guys with AI (theme from Meta)
+ * Item 1 Will NVIDIA remain king of AI HW for next few years
+   * Jim Keller runs Tenstorrent
+   * AMD has AI HW
+   * Google TPU
+   * Startups
 
- * Item 2 Multi-AI systems
-   * Husky https://arxiv.org/abs/2406.06469
-   * 
+ * Item 2 Related: Energy demands to power AI future
+   * Recent news articles
+     * https://www.cnbc.com/2024/07/02/googles-carbon-emissions-surge-nearly-50percent-due-to-ai-energy-demand.html
+     * https://time.com/6987773/ai-data-centers-energy-usage-climate-change/
+     * https://www.cbsnews.com/news/how-surging-demand-for-energy-and-rise-of-ai-is-straining-the-power-grid-in-u-s/
 
- * Item 3 Steve's travels and talks
-   * Met with MIRI folks 1-on-1
-   * Yann Lecun
-   * Georgetown University
-   * NIST workgroup lead
+ * Item 3 How effective is current state of AI regulation?
+   * Bipartisan support for some things (NCII = Non-consentual intimate images)
+   * Anthropic's response and California SB-1047: https://techcrunch.com/2024/08/15/california-weakens-bill-to-prevent-ai-disasters-before-final-vote-taking-advice-from-anthropic/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAGu535K1GDHOB-jYjg8Q058oaXaf9NrFvqE1tCjLfrMXEWosIcMyjWDDFjZD4iDma4OdZvf-NVuSG2a-wOdyYNWqY2Da0mZYnRufDrwWCllmFdqcLw9Zk4v-b0ZEZSu58rBvltgbM0e1k3YXqiMSLP8riyii-RX-8TeWYS5mkR2t
+   * Managing Misuse Risk for Dual-Use Foundation Models (NIST AI 800-1) open for comments
+
+ * Item 4 Graphics and images
+   * SIGGRAPH 2024
+     * Jensen Huang and Mark Zuckerberg talk
+       * 9 minute summary, https://www.youtube.com/watch?v=bzQd86tBzek
+       * Full video, https://www.youtube.com/watch?v=w-cmMcMZoZ4
+   * Imagegen from Google
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #72
