@@ -1,3 +1,25 @@
+# FOCO MLMI Symposium Meeting #74
+
+**Date:** January 22nd, 2024   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 Overview of GFLOW networks from Yoshua Bengio
+   * https://milayb.notion.site/The-GFlowNet-Tutorial-95434ef0e2d94c24aab90e69b30be9b3
+   * https://www.iro.umontreal.ca/~bengioy/Alignment-Workshop-11dec2023.pptx
+
+ * Item 2 Provably safe systems for AGI
+   * It would be great to discuss this with respect to silicon and SW security. Provably correct code has been around for a while, but its not as flexible as code verified with random and directed tests...
+   * "Provably safe systems: the only path to controllable AGI": [https://arxiv.org/abs/2309.01933](https://arxiv.org/abs/2309.01933)
+
+ * Item 3 HW, SW, and chess capabilities informing AGI milestone timing
+   * See previous charts emailed by Steve
+
+ * Item 4: Suggestions?
+
+------------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #73
 
 **Date:** August 28st, 2024   5:30p - 8:00p (late discussion until 9PM)
