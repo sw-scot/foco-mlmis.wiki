@@ -1,6 +1,30 @@
+# FOCO MLMI Symposium Meeting #75
+
+**Date:** June 18th, 2025   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** (see email) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+The agenda is a general discussion of the CHAI workshop: [https://workshop.humancompatible.ai/agenda/?date=2025-06-07 ](https://workshop.humancompatible.ai/agenda/?date=2025-06-07)
+
+   Some interesting papers from the workshop:
+  -  AI can help humans find common ground in democratic deliberation
+         [https://www.science.org/stoken/author-tokens/ST-2196/full ](https://www.science.org/stoken/author-tokens/ST-2196/full)
+  - Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs
+             https://arxiv.org/pdf/2502.17424
+  - Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems
+     (the lead author, 'davidad', has interesting ideas about positive AI that he discussed in a panel and I talked to him about later):
+             https://arxiv.org/html/2405.06624v2
+   - Safety Alignment Should be Made More Than Just a Few Tokens Deep
+            [ https://openreview.net/pdf?id=6Mxhg9PtDE](https://openreview.net/pdf?id=6Mxhg9PtDE)
+
+  Given time we can discuss the IASEAI summary email or other topics.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #74
 
-**Date:** January 22nd, 2024   5:30p - 8:00p (late discussion until 9PM)
+**Date:** January 22nd, 2025   5:30p - 8:00p (late discussion until 9PM)
 
 **Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
 
