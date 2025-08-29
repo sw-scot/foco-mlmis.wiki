@@ -1,3 +1,29 @@
+# FOCO MLMI Symposium Meeting #76
+
+**Date:** September 3rd, 2025   5:30p - 8:00p (late discussion until 9PM)
+
+**Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
+
+ * 5:30-5:40: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 AGI conference
+   * [AGI 2025 Schedule](https://agi-conf.org/2025/schedule/?mc_cid=a231bc07fb&mc_eid=8f0434f763)
+   * [Contemplative Artificial Intelligence](https://arxiv.org/pdf/2504.15125?)
+
+ * Item 2 IWSSL workshop
+   * [IWSSL main page](https://www.dollabs.com/post/the-fifth-international-workshop-on-situated-self-guided-learning-(iwssl-2025)-6823998f4309ec0a18d09122)
+   * Steve presented and we discussed HW/SW trends related to AGI and ASI
+   * Olivier Georgeon and others discussed schema mechanism 2.0
+   * NARS ([BNon-axiomatic Reasoning System](https://cis.temple.edu/~pwang/NARS-Intro.html))
+
+ * Item 3 Path to AGI discussion
+   * LLM++ (improve training, COT, MOE, Society of LLM, etc)
+   * Active Inference (update estimation of world state and how your actions affect it)
+   * NARS?
+   * Ben Goertzel's OpenCog Hyperon?
+   * AI/ML papers doubling every 23 months -> As many papers in 2 years as in the last 50
+
+--------------------------------------------------------------------------------------------------------------------------------------------
 # FOCO MLMI Symposium Meeting #75
 
 **Date:** June 18th, 2025   5:30p - 8:00p (late discussion until 9PM)
