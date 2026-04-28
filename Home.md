@@ -1,5 +1,32 @@
 # FOCO MLMI Symposium Meeting #76
 
+**Date:** May 5th, 2026   5:45p - 8:00p (late discussion until 9PM)
+
+**Location:** Steve's house and Skype meeting (see email)
+
+ * 5:45-6PM: Socializing, come to order, discuss order of agenda items based on attendee interest and conflicts
+
+ * Item 1 The New Loop: A future history of the AI transition (Roger Ison)
+   * [Microsoft drive document on new economic finance loop](https://1drv.ms/b/c/ee78047529b76dff/IQBaymZIV-ORQLk2D6-hJQtwAY5eh3_dZC1r5Evz6T7INU4?e=Um61Fs)
+   * [The New Loop on Substack](https://substack.com/home/post/p-195175967)
+
+ * Item 2 AGI 2026 conference in July 2026 (Steve Kommrusch)
+   * [AGI 2026 Schedule](https://agi-conference.org/)
+   * Raman, not Varelse — Why Acceptably Controllable AGI Policies Cluster Around Human-Like Stacks
+
+ * Item 3 Mythos and cybersecurity
+   * [NYT article on Mythos' capabilities and risks](https://www.nytimes.com/2026/04/22/technology/anthropics-mythos-ai.html)
+
+ * Item 4 CSU class on Catholocism and the AI Revolution
+   * Title: Catholicism and the AI Revolution.
+   * Topic: An interdisciplinary survey of Catholic and interfaith perspectives on the ethical, social, theological, and philosophical significance of the Artificial Intelligence revolution.
+   * One class period discussed [Techno-optimist Manifesto](https://a16z.com/the-techno-optimist-manifesto/)
+   * One class period discussed [If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/)
+
+------------------------------------------------------------------------------------------------------------------
+
+# FOCO MLMI Symposium Meeting #76
+
 **Date:** September 3rd, 2025   5:30p - 8:00p (late discussion until 9PM)
 
 **Location:** Advantest (4700 Innovation Drive, Unit D) and Skype meeting (see email)
